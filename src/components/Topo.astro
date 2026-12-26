@@ -1,8 +1,10 @@
 ---
-// Cabeçalho das páginas do blog, no mesmo desenho do topo da home.
-const whatsapp =
-  'https://wa.me/5551991006411?text=' +
-  encodeURIComponent('Oi, Filipe! Li o blog da Seja e quero falar com um especialista sobre a divulgação da minha pesquisa.');
+// Cabeçalho das páginas, no mesmo desenho do topo da home.
+// Usado no blog (Base.astro) e em /ciencia/. A mensagem do WhatsApp muda com a página.
+const {
+  mensagem = 'Oi, Filipe! Li o blog da Seja e quero falar com um especialista sobre a divulgação da minha pesquisa.',
+} = Astro.props;
+const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
 ---
 <header class="topo margem">
   <a href="/" aria-label="Seja Creator, início" class="simbolo"><img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" width="36" height="38"></a>

@@ -2,6 +2,7 @@
 import DoBlog from '../../components/DoBlog.astro';
 import Historias from '../../components/Historias.astro';
 import Editais from '../../components/Editais.astro';
+import Topo from '../../components/Topo.astro';
 ---
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -366,9 +367,11 @@ import Editais from '../../components/Editais.astro';
     .simbolo-bg { width: 480px; }
     .cta { padding: 17px 28px; font-size: 17px; }
   }
+  .margem { padding-left: clamp(20px, 5vw, 64px); padding-right: clamp(20px, 5vw, 64px); }
 </style>
 </head>
 <body class="sem-js">
+<Topo mensagem="Oi, Filipe! Vi a página de divulgação científica da Seja e quero falar com um especialista sobre a minha pesquisa." />
 
 <main>
 <!-- HERO -->
