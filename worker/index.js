@@ -1,6 +1,7 @@
 // Worker do site da Seja no Cloudflare.
 // Leva o www e os endereços antigos das páginas da Wix para os novos
-// com redirecionamento permanente (301) e entrega o resto direto de dist/.
+// com redirecionamento permanente (301), põe a barra no fim dos endereços
+// de página e entrega o resto direto de dist/.
 
 const DOMINIO = 'sejacreator.com.br';
 
@@ -33,14 +34,44 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Um endereço só por página: /pasta e /pasta/index.html levam a /pasta/
+    // com 301 (o Cloudflare faria 307, que o Google trata como temporário).
+    const caminho = url.pathname;
+    if (caminho.endsWith('/index.html')) {
+      url.pathname = caminho.slice(0, -'index.html'.length);
+      return Response.redirect(url.toString(), 301);
+    }
+    const ultimo = caminho.split('/').pop();
+    if (caminho !== '/' && !caminho.endsWith('/') && !ultimo.includes('.')) {
+      url.pathname = caminho + '/';
+      return Response.redirect(url.toString(), 301);
+    }
+
     const resposta = await env.ASSETS.fetch(request);
+
+    let saida = resposta;
+
+    // Nos posts, links para outros sites abrem em nova aba
+    const html = (resposta.headers.get('content-type') || '').includes('text/html');
+    if (html && caminho.startsWith('/blog/') && caminho !== '/blog/') {
+      saida = new HTMLRewriter()
+        .on('article a[href^="http"]', {
+          element(a) {
+            const href = a.getAttribute('href') || '';
+            if (href.startsWith(`https://${DOMINIO}`)) return;
+            a.setAttribute('target', '_blank');
+            a.setAttribute('rel', 'noopener');
+          },
+        })
+        .transform(resposta);
+    }
 
     // Prévias de PR (*.workers.dev) não entram no Google
     if (url.hostname.endsWith('.workers.dev')) {
-      const previa = new Response(resposta.body, resposta);
+      const previa = new Response(saida.body, saida);
       previa.headers.set('X-Robots-Tag', 'noindex');
       return previa;
     }
-    return resposta;
+    return saida;
   },
 };
