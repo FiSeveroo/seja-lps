@@ -2,6 +2,7 @@
 import DoBlog from '../../components/DoBlog.astro';
 import Historias from '../../components/Historias.astro';
 import Editais from '../../components/Editais.astro';
+import Topo from '../../components/Topo.astro';
 ---
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -44,6 +45,113 @@ import Editais from '../../components/Editais.astro';
     "@type": "Thing",
     "name": "Divulgação científica"
   }
+}
+</script>
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://sejacreator.com.br/" },
+    { "@type": "ListItem", "position": 2, "name": "Divulgação científica", "item": "https://sejacreator.com.br/ciencia/" }
+  ]
+}
+</script>
+<!-- FAQPage: mesmas perguntas e respostas da seção "Perguntas frequentes". Mudou o texto lá? Mude aqui também. -->
+<script type="application/ld+json" is:inline>
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O que é um plano de divulgação científica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o documento que define como a pesquisa vai circular fora da universidade: para quem, por quais canais e formatos, com que frequência, quem faz o quê e como acompanhar o impacto social. Editais de FAPERGS, CNPq e CAPES pedem cada vez mais esse plano, e ele precisa caber na realidade do grupo, sem virar sobrecarga."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a Seja entra num edital? Precisa estar prevista no orçamento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A gente constrói o plano de divulgação junto com o grupo, ainda na escrita da proposta. Quando a execução também fica com a Seja, ela precisa estar prevista no orçamento, seguindo as regras do edital para contratação de serviços. Alguns editais pedem outros orçamentos para comparação. No Nós em redes (FAPERGS 06/2025), a Seja consta oficialmente no projeto aprovado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto tempo leva para montar o plano de divulgação de uma proposta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende do edital e do momento da proposta: o tamanho do projeto, o que o formulário pede, se o grupo já tem canais e quanto tempo falta para o prazo de submissão. Quanto antes a gente começar a caminhar ao lado do grupo, melhor o plano conversa com o resto da proposta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A Seja continua depois que o projeto é aprovado? Como funciona a execução?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Depois da aprovação, a Seja executa o que foi previsto no plano, organizado em etapas ao longo da vigência do projeto. Isso pode incluir formação da equipe, consultoria para as redes, edição, design e gestão de comunidade. O conteúdo e o rigor continuam com os pesquisadores. No Nós em redes, o trabalho segue em seis etapas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre Projeto e Parceria contínua?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Projeto tem escopo e prazo definidos: um lançamento, uma campanha, a base inicial de um canal ou o plano de um edital. A Parceria contínua é um acompanhamento de longo prazo, com estratégia, planejamento, edição, design e gestão das plataformas. É o que fazemos com o Nós da Docência desde 2024. Um Projeto pode virar parceria, se fizer sentido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona a formação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As formações unem teoria crítica das plataformas e prática de criação de conteúdo, e são pensadas para grupos: equipes de pesquisa, programas de pós-graduação e eventos acadêmicos. Já fizemos formação com a equipe do Grupo Lola e um minicurso presencial no VII Semidiscom (UFRGS). O formato depende do grupo e do objetivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso já ter redes sociais ou público para começar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não precisa. Dá para começar do zero, e às vezes é até melhor, porque a gente define junto onde a pesquisa faz sentido estar antes de abrir qualquer canal. Se o grupo já tem perfis, partimos do que existe. O ponto de partida é a pesquisa e as pessoas com quem ela precisa conversar."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês produzem o conteúdo ou ensinam o grupo a produzir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois, com uma divisão clara. O texto e o rigor científico ficam com os pesquisadores: a gente não escreve conteúdo, roteiro nem legenda. A Seja escuta, ajuda a transformar o que já existe em formatos, sugere ajustes e cuida da edição, do design e da gestão de comunidade. E ensina no dia a dia, junto com as formações."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto custa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O valor depende do serviço e do escopo: número de etapas, tamanho da equipe, formatos e tempo de acompanhamento. Por isso a gente monta cada proposta depois da primeira conversa. Em editais, o orçamento é pensado junto com o grupo para caber na rubrica e no cronograma do projeto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês garantem número de seguidores ou alcance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Seguidores e alcance dependem muito de como cada plataforma distribui o conteúdo. Por isso, combinamos com o grupo indicadores que façam sentido para a pesquisa, como conversas, parcerias e uso do conhecimento fora da universidade, e um ritmo possível de manter na rotina."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como é a primeira conversa e o que eu preciso levar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A primeira conversa é pelo WhatsApp, direto com a gente, e serve para entender a sua pesquisa, o seu grupo e o que vocês precisam agora. Se houver edital, leve o link e o prazo de submissão. Também ajuda trazer um resumo do projeto e os canais que já existem."
+      }
+    }
+  ]
 }
 </script>
 <link rel="preload" href="/fonts/Futuru-Medium.woff2" as="font" type="font/woff2" crossorigin>
@@ -259,9 +367,11 @@ import Editais from '../../components/Editais.astro';
     .simbolo-bg { width: 480px; }
     .cta { padding: 17px 28px; font-size: 17px; }
   }
+  .margem { padding-left: clamp(20px, 5vw, 64px); padding-right: clamp(20px, 5vw, 64px); }
 </style>
 </head>
 <body class="sem-js">
+<Topo mensagem="Oi, Filipe! Vi a página de divulgação científica da Seja e quero falar com um especialista sobre a minha pesquisa." />
 
 <main>
 <!-- HERO -->
