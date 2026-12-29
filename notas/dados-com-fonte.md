@@ -18,6 +18,14 @@ Use estes números exatamente assim, sempre com a fonte junto. Revisado em 04 e 
 | Ciclo avaliativo 2025 a 2028; Avaliação Quadrienal em 2029; coleta de dados anual; notas de 1 a 7 (1 e 2 levam à desativação). | CAPES, Portaria nº 109/2025, arts. 3, 18, 35 e 36. |
 | No ciclo 2025-2028, a CAPES deixa de publicar a lista de revistas com nota Qualis; a classificação passa a ser do artigo. | CAPES, Ofício Circular nº 46/2024-DAV; Carvalho, Souza Filho e Sarmento, The Conversation Brasil (2026). |
 | A CAPES tem 50 áreas de avaliação. | CAPES, página "Sobre as áreas de avaliação". |
+| Nas chamadas CNPq nº 38/2026 e CNPq/MIR nº 23/2026, o Plano de Divulgação Científica é parte obrigatória da proposta (item 6.6 "e" na 38). | CNPq, Chamada nº 38/2026, item 6.6; Chamada nº 23/2026, lista de itens da proposta. Conferido no PDF em 29/12/2026. |
+| Na Chamada CNPq nº 38/2026, o critério "Qualidade do plano de divulgação científica" tem peso 2 numa soma de 10 (A 4, B 2, C 1, D 1, E 2), o mesmo da experiência prévia do proponente (B). | CNPq, Chamada nº 38/2026, item 7.1.1. Na Chamada nº 35/2026, o plano divide o critério D (peso 2) com o Plano de Bolsas: não citar a 35 como "nota própria". |
+| Não contam como divulgação: anais de eventos, palestras técnicas, artigos científicos, ações e sites de divulgação de eventos acadêmicos; público não especializado = sem formação no tema, em linguagem simples. | CNPq, Chamada nº 38/2026, itens 6.6.13 e 6.6.14; Chamada CNPq/MIR nº 23/2026, item 7.1.1.4.2. |
+| O plano deve prever divulgação dos resultados parciais e finais. | Chamada CNPq/MIR nº 23/2026, item 7.1.1.4. |
+| O relatório final pede informações sobre a execução das atividades de divulgação, com textos, links, fotos, vídeos ou áudios. | CNPq, Chamada nº 38/2026, item 12.1.2 "d". |
+| A Chamada nº 35/2026 exige ao menos uma bolsa ADC-BC, destinada a atividades e produtos de divulgação científica. | CNPq, Chamada nº 35/2026, itens 5.1.5 e 5.1.6. |
+| É vedado ao beneficiário "efetuar contratos ou pagar serviços a membros da equipe do projeto". | Portaria CNPq nº 2.702, de 10 abr. 2026, art. 52, V (DOU, 14 abr. 2026). Conferido no DOU em 29/12/2026. |
+| Propostas idênticas de proponentes diferentes são indeferidas. | CNPq, Chamada nº 38/2026, item 6.6.8. |
 
 ## Usar só com a redação correta
 
