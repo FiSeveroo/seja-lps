@@ -12,6 +12,7 @@ interface Props {
   tipo?: 'website' | 'article';
   dados?: object[]; // JSON-LD extra
   semIndice?: boolean;
+  mensagem?: string; // texto do WhatsApp no topo
 }
 
 const {
@@ -23,6 +24,7 @@ const {
   tipo = 'website',
   dados = [],
   semIndice = false,
+  mensagem,
 } = Astro.props;
 
 const url = new URL(caminho, 'https://sejacreator.com.br').toString();
@@ -68,7 +70,7 @@ a { color: inherit; }
 </style>
 </head>
 <body>
-<Topo />
+<Topo mensagem={mensagem} />
 <main>
   <slot />
 </main>

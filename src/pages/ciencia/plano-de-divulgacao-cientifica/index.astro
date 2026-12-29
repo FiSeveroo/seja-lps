@@ -1,0 +1,227 @@
+---
+// Página de serviço: plano de divulgação científica para editais (frente Projeto).
+// Termo principal: "plano de divulgação científica para editais". Rascunho aprovado no
+// Design ("LP plano de divulgação científica · Seja Creator"). Dados com fonte em
+// notas/dados-com-fonte.md. As perguntas do FAQPage são as mesmas da seção de perguntas.
+import Base from '../../../layouts/Base.astro';
+
+const url = 'https://sejacreator.com.br/ciencia/plano-de-divulgacao-cientifica/';
+const whatsapp =
+  'https://wa.me/5551991006411?text=' +
+  encodeURIComponent('Oi, Filipe! Vi a página de plano de divulgação científica da Seja e quero conversar sobre um edital.');
+
+const perguntas = [
+  {
+    q: 'Quanto tempo leva para montar o plano?',
+    a: 'Depende do edital e do momento da proposta: o tamanho do projeto, o que o formulário pede, se o grupo já tem canais e quanto falta para o prazo. Quanto antes a gente começar, melhor o plano conversa com o resto da proposta.',
+  },
+  {
+    q: 'A Seja precisa estar no orçamento do projeto?',
+    a: 'Só se a execução também ficar com a Seja. Nesse caso, ela entra no orçamento como contratação de serviços de terceiros, seguindo as regras de cada financiador. No CNPq, por exemplo, é vedado pagar serviços a membros da equipe do projeto, então a Seja aparece no orçamento e não na equipe (Portaria CNPq nº 2.702/2026, art. 52, V). A gente confere essas regras com o grupo antes da submissão.',
+  },
+  {
+    q: 'Vocês escrevem o conteúdo da divulgação?',
+    a: 'O texto e o rigor ficam com os pesquisadores. A gente ajuda a transformar o que já existe em formatos e cuida da edição, do design e da gestão de comunidade.',
+  },
+  {
+    q: 'Um bom plano garante a aprovação?',
+    a: 'Não. A aprovação depende da avaliação do projeto inteiro. O plano mostra, com clareza, como a pesquisa vai circular fora da universidade e quem vai fazer isso acontecer.',
+  },
+];
+
+const dados = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': url + '#pagina',
+    url,
+    name: 'Plano de divulgação científica para editais',
+    inLanguage: 'pt-BR',
+    isPartOf: { '@id': 'https://sejacreator.com.br/#site' },
+    about: { '@id': url + '#servico' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': url + '#servico',
+    name: 'Plano de divulgação científica para editais',
+    serviceType: 'Plano de divulgação científica',
+    description:
+      'Construção do plano de divulgação científica e impacto social de propostas de pesquisa, junto com o grupo, e execução em etapas depois da aprovação.',
+    provider: { '@id': 'https://sejacreator.com.br/#organizacao' },
+    areaServed: { '@type': 'Country', name: 'Brasil' },
+    audience: { '@type': 'Audience', audienceType: 'Pesquisadores, grupos de pesquisa e programas de pós-graduação' },
+    url,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: perguntas.map((p) => ({
+      '@type': 'Question',
+      name: p.q,
+      acceptedAnswer: { '@type': 'Answer', text: p.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Divulgação científica', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 3, name: 'Plano de divulgação científica', item: url },
+    ],
+  },
+];
+---
+<Base
+  titulo="Plano de divulgação científica para editais · Seja Creator"
+  descricao="A Seja constrói com o seu grupo o plano de divulgação científica da proposta e caminha ao lado na execução depois da aprovação. CNPq, FAPERGS e CAPES."
+  caminho="/ciencia/plano-de-divulgacao-cientifica/"
+  dados={dados}
+  mensagem="Oi, Filipe! Vi a página de plano de divulgação científica da Seja e quero conversar sobre um edital."
+>
+<style is:inline>
+.pd h1, .pd h2, .pd h3 { text-wrap: balance; }
+.pd .h2 { margin: 0 0 56px; font-size: 52px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #8338EB; }
+.pd .secao { padding: 120px clamp(20px, 5vw, 64px); }
+.pd .caixa { max-width: 1160px; margin: 0 auto; }
+.pd .linha { margin: 0; padding: 22px 0; border-top: 2px solid #E6E3EE; font-size: 21px; line-height: 1.5; }
+.pd .fonte { margin: 0; font-size: 15px; line-height: 1.5; color: #55526A; }
+.pd .botao { display: inline-block; text-decoration: none; font-size: 18px; font-weight: 700; padding: 18px 32px; border-radius: 999px; }
+.pd .passo { display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #8338EB; padding-top: 24px; }
+.pd .passo h3 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.pd .passo p { margin: 0; font-size: 19px; line-height: 1.6; }
+.pd .item { display: flex; gap: 24px; padding: 22px 0; border-top: 2px solid #E6E3EE; }
+.pd .item b { font-size: 32px; font-weight: 800; color: #8338EB; min-width: 48px; line-height: 1.2; }
+.pd .item span { font-size: 21px; line-height: 1.5; }
+.pd details { border-top: 2px solid #E6E3EE; padding: 22px 0; }
+.pd details:last-of-type { border-bottom: 2px solid #E6E3EE; }
+.pd summary { list-style: none; cursor: pointer; }
+.pd summary::-webkit-details-marker { display: none; }
+.pd summary h3 { display: inline; margin: 0; font-size: 24px; line-height: 1.3; font-weight: 700; }
+.pd details p { margin: 16px 0 0; font-size: 19px; line-height: 1.65; }
+@media (max-width: 860px) {
+  .pd .h1 { font-size: 40px !important; }
+  .pd .h2 { font-size: 32px; margin-bottom: 40px; }
+  .pd .secao { padding-top: 80px; padding-bottom: 80px; }
+  .pd .item span, .pd .linha { font-size: 19px; }
+}
+</style>
+<div class="pd">
+
+<section style="background: #5A3EE0 url('/assets/bg1.webp') center / cover no-repeat; color: #FFFFFF; padding: 0 clamp(20px, 5vw, 64px);">
+  <div class="caixa" style="padding: 96px 0 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+      <h1 class="h1" style="margin: 0; font-size: 72px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em;">Plano de divulgação científica para editais</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.55; max-width: 560px;">A gente constrói com o seu grupo o plano de divulgação da proposta e, se o projeto for aprovado, caminha ao lado na execução.</p>
+      <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="align-self: flex-start; background: #FF006E; color: #FFFFFF;">Conversar sobre o meu edital</a>
+    </div>
+    <img src="/assets/ilustra-home-servico-editais-v1.svg" width="560" height="420" alt="" aria-hidden="true" style="flex: 1 1 380px; min-width: 0; max-width: 520px; width: 100%; height: auto;">
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="max-width: 900px;">Para quando o edital pede divulgação e o prazo está correndo.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); column-gap: 56px;">
+      <p class="linha">O formulário tem um campo de plano de divulgação ou de impacto social, e ninguém do grupo sabe por onde começar.</p>
+      <p class="linha">A proposta vai para FAPERGS, CNPq, CAPES ou outra fundação, e a divulgação precisa conversar com o resto do projeto.</p>
+      <p class="linha">O programa de pós-graduação quer chegar ao fim do quadriênio com ações de divulgação registradas, e não só lembradas.</p>
+      <p class="linha">O grupo ainda não tem canais, ou tem perfis parados, e quer um plano que caiba na rotina de pesquisa, aula e orientação.</p>
+      <p class="linha">A chamada prevê uma bolsa de divulgação científica, e o grupo quer que essa pessoa tenha formação e acompanhamento para fazer o trabalho bem.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div class="caixa" style="display: flex; flex-wrap: wrap; gap: 56px;">
+    <div style="flex: 1 1 360px; min-width: 0;">
+      <h2 class="h2" style="margin-bottom: 24px;">O que o plano responde.</h2>
+      <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #55526A;">Um plano de divulgação científica é o documento que define como a pesquisa vai circular fora da universidade. Na proposta, ele mostra ao avaliador que a divulgação foi pensada desde o início.</p>
+      <p style="margin: 20px 0 0; font-size: 19px; line-height: 1.65;">Os editais pedem ações para quem está fora da área, em linguagem simples. Artigos científicos, anais de eventos, palestras técnicas e sites de eventos acadêmicos não contam como divulgação.</p>
+      <p class="fonte" style="margin-top: 12px;">Fonte: CNPq, Chamada nº 38/2026, itens 6.6.13 e 6.6.14; Chamada CNPq/MIR nº 23/2026, item 7.1.1.4.2.</p>
+    </div>
+    <ol style="flex: 1 1 560px; min-width: 0; margin: 0; padding: 0; list-style: none;">
+      <li class="item"><b>01</b><span><strong>Para quem</strong> a pesquisa precisa chegar, para além do "público em geral".</span></li>
+      <li class="item"><b>02</b><span><strong>Por quais canais e formatos</strong>: podcast, vídeo, redes, blog, materiais impressos, ações com a comunidade e eventos.</span></li>
+      <li class="item"><b>03</b><span><strong>Com que frequência e quem faz o quê</strong>, num ritmo que o grupo consegue manter, com o que divulgar durante o projeto e ao final.</span></li>
+      <li class="item"><b>04</b><span><strong>Quanto custa e em que etapa</strong>, com cada entrega descrita, dentro da rubrica e do cronograma do edital.</span></li>
+      <li class="item" style="border-bottom: 2px solid #E6E3EE;"><b>05</b><span><strong>Como acompanhar e registrar</strong> o que acontece, com <a href="/blog/indicadores-plano-divulgacao-cientifica/">indicadores</a> que fazem sentido para a pesquisa e as evidências que o relatório final vai pedir.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="text-align: center;">Como funciona.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 40px;">
+      <div class="passo"><h3>1. Primeira conversa</h3><p>Você manda o link do edital, o prazo e um resumo do projeto. A gente entende o que o formulário pede.</p></div>
+      <div class="passo"><h3>2. Plano junto com o grupo</h3><p>Construímos o plano ainda na escrita da proposta, a partir da pesquisa de vocês, para ele conversar com os objetivos e a metodologia. Cada plano é escrito para um projeto.</p></div>
+      <div class="passo"><h3>3. Orçamento e etapas</h3><p>Se a execução ficar com a Seja, ela entra no orçamento como serviço de terceiros, seguindo as regras de cada financiador.</p></div>
+      <div class="passo" style="border-top-color: #FB5507;"><h3>4. Execução depois da aprovação</h3><p>Em etapas, ao longo da vigência: formação da equipe e dos bolsistas de divulgação, consultoria para as redes, edição, design e gestão de comunidade.</p></div>
+    </div>
+    <p style="margin: 56px auto 0; max-width: 760px; text-align: center; font-size: 21px; line-height: 1.5; font-weight: 700;">O texto e o rigor científico ficam com quem pesquisa. A Seja cuida do formato, da edição, do design e da comunidade.</p>
+  </div>
+</section>
+
+<section class="secao" style="background: #8338EB; color: #FFFFFF; position: relative; overflow: hidden;">
+  <img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" aria-hidden="true" loading="lazy" style="position: absolute; right: -120px; bottom: -140px; width: 560px; height: auto; opacity: 0.07;">
+  <div class="caixa" style="position: relative;">
+    <h2 class="h2" style="color: #FFFFFF; max-width: 880px;">A divulgação já entra na avaliação.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 48px;">
+      <div>
+        <h3 style="margin: 0 0 12px; font-size: 26px; line-height: 1.2; font-weight: 700;">Nos editais</h3>
+        <p style="margin: 0 0 16px; font-size: 21px; line-height: 1.55;">Chamadas de pesquisa do CNPq abertas no fim de 2026 pedem o Plano de Divulgação Científica como parte da proposta, com nota própria. Na Chamada 38/2026, ele tem peso 2 numa soma de 10, o mesmo da experiência de quem propõe.</p>
+        <p class="fonte" style="color: #EDE3FF;">Fonte: CNPq, Chamada nº 38/2026, itens 6.6 e 7.1.1.</p>
+      </div>
+      <div>
+        <h3 style="margin: 0 0 12px; font-size: 26px; line-height: 1.2; font-weight: 700;">Na pós-graduação</h3>
+        <p style="margin: 0 0 16px; font-size: 21px; line-height: 1.55;">As diretrizes da CAPES para o ciclo 2025-2028 citam podcasts, vídeos, canais em plataformas digitais e a disseminação de resultados nas redes sociais entre os produtos de popularização da ciência.</p>
+        <p class="fonte" style="color: #EDE3FF;">Fonte: CAPES, Diretrizes comuns da Avaliação de Permanência, 2025, p. 45.</p>
+      </div>
+      <div>
+        <h3 style="margin: 0 0 12px; font-size: 26px; line-height: 1.2; font-weight: 700;">No Caso de Impacto</h3>
+        <p style="margin: 0 0 16px; font-size: 21px; line-height: 1.55;">Todo programa deve apresentar ao menos um Caso de Impacto no quadriênio, com evidências do efeito percebido fora da academia. Um plano com registro desde o início ajuda a reunir essas evidências.</p>
+        <p class="fonte" style="color: #EDE3FF;">Fonte: CAPES, Diretrizes comuns da Avaliação de Permanência, 2025, p. 49 e 54.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2">Uma história que ajudamos a contar.</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 40px; background: #F5F4F8; border-radius: 20px; padding: clamp(24px, 4vw, 40px); align-items: center;">
+      <img src="/assets/nos-em-redes.webp" width="360" height="250" loading="lazy" alt="Participantes do 1º Seminário Nós em redes" style="flex: 0 1 360px; min-width: 0; width: 100%; max-width: 360px; border-radius: 16px;">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+        <h3 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700;">Nós em redes, do edital à execução</h3>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65;">Projeto do Grupo Lola (Unisinos), coordenado pela professora Maria Cláudia Dal'Igna e aprovado no edital FAPERGS 06/2025. A Seja participou da construção da proposta, consta oficialmente no projeto aprovado e executa o serviço em seis etapas, de 2026 a 2028, com duas frentes: formação da equipe e consultoria para as redes.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65;">Na primeira etapa, em agosto de 2026, fizemos a formação "Introdução às plataformas digitais", a consultoria para as redes e o apoio gráfico ao seminário Nós nas Redes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div style="max-width: 860px; margin: 0 auto;">
+    <h2 class="h2" style="margin-bottom: 40px;">Perguntas sobre o plano.</h2>
+    {perguntas.map((p) => (
+      <details>
+        <summary><h3>{p.q}</h3></summary>
+        <p>{p.a}</p>
+      </details>
+    ))}
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Quer entender antes de conversar? Leia o texto <a href="/blog/indicadores-plano-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">Indicadores para um plano de divulgação científica</a>, ou veja <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+  </div>
+</section>
+
+<section class="secao" style="background: #FF006E; color: #FFFFFF; text-align: center;">
+  <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px;">
+    <h2 class="h2" style="color: #FFFFFF; margin: 0;">Tem um edital aberto?</h2>
+    <p style="margin: 0; font-size: 21px; line-height: 1.55;">Mande o link e o prazo. A gente conversa sobre o que cabe na sua proposta.</p>
+    <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="background: #FFFFFF; color: #FF006E;">Conversar sobre o meu edital</a>
+  </div>
+</section>
+
+</div>
+</Base>
