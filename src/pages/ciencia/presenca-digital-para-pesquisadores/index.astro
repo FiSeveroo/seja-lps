@@ -1,0 +1,241 @@
+---
+// Página de serviço: presença digital para pesquisadores (frente Parceria contínua).
+// Termos: "presença digital para pesquisadores", "redes sociais para pesquisadores".
+// Rascunho no Design ("LP presença digital para pesquisadores · Seja Creator").
+// Dados com fonte em notas/dados-com-fonte.md (CGEE, CAPES e números autorizados do Nós da Docência).
+// As perguntas do FAQPage são as mesmas da seção de perguntas.
+import Base from '../../../layouts/Base.astro';
+
+const url = 'https://sejacreator.com.br/ciencia/presenca-digital-para-pesquisadores/';
+const mensagem = 'Oi, Filipe! Vi a página de presença digital para pesquisadores da Seja e quero conversar sobre as redes do meu grupo.';
+const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
+
+const perguntas = [
+  {
+    q: 'Preciso já ter redes sociais ou público para começar?',
+    a: 'Não precisa. Dá para começar do zero, e às vezes é até melhor, porque a gente define junto onde a pesquisa faz sentido estar antes de abrir qualquer canal. Se o grupo já tem perfis, partimos do que existe.',
+  },
+  {
+    q: 'Vocês escrevem o conteúdo?',
+    a: 'O texto e o rigor científico ficam com os pesquisadores: a gente não escreve conteúdo, roteiro nem legenda. A Seja escuta, ajuda a transformar o que já existe em formatos, sugere ajustes e cuida da edição, do design e da gestão de comunidade.',
+  },
+  {
+    q: 'Em quais plataformas vocês trabalham?',
+    a: 'Trabalhamos com Instagram, YouTube, podcast, LinkedIn, site e newsletter. Onde a sua pesquisa vai estar a gente define junto na estratégia, pensando primeiro no formato.',
+  },
+  {
+    q: 'Vocês garantem número de seguidores ou alcance?',
+    a: 'Não. Seguidores e alcance dependem muito de como cada plataforma distribui o conteúdo. Por isso, combinamos com o grupo indicadores que façam sentido para a pesquisa, como conversas, parcerias e uso do conhecimento fora da universidade, e um ritmo possível de manter na rotina.',
+  },
+  {
+    q: 'Qual a diferença entre Projeto e Parceria contínua?',
+    a: 'O Projeto tem escopo e prazo definidos: um lançamento, uma campanha, a base inicial de um canal ou o plano de um edital. A Parceria contínua é um acompanhamento de longo prazo. Um Projeto pode virar parceria, se fizer sentido.',
+  },
+  {
+    q: 'Quanto custa?',
+    a: 'O valor depende do escopo: formatos, plataformas, tamanho da equipe e tempo de acompanhamento. Montamos cada proposta depois da primeira conversa.',
+  },
+];
+
+const dados = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': url + '#pagina',
+    url,
+    name: 'Presença digital para pesquisadores',
+    inLanguage: 'pt-BR',
+    isPartOf: { '@id': 'https://sejacreator.com.br/#site' },
+    about: { '@id': url + '#servico' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': url + '#servico',
+    name: 'Presença digital para pesquisadores',
+    serviceType: 'Gestão de presença digital e redes sociais para pesquisadores',
+    description:
+      'Parceria contínua com pesquisadores e grupos de pesquisa: estratégia, edição, design, publicação e gestão de comunidade nas redes sociais e plataformas digitais, com reunião semanal. O texto e o rigor ficam com quem pesquisa.',
+    provider: { '@id': 'https://sejacreator.com.br/#organizacao' },
+    areaServed: { '@type': 'Country', name: 'Brasil' },
+    audience: { '@type': 'Audience', audienceType: 'Pesquisadores, grupos de pesquisa, programas de pós-graduação e projetos de pesquisa' },
+    url,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: perguntas.map((p) => ({
+      '@type': 'Question',
+      name: p.q,
+      acceptedAnswer: { '@type': 'Answer', text: p.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Divulgação científica', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 3, name: 'Presença digital para pesquisadores', item: url },
+    ],
+  },
+];
+---
+<Base
+  titulo="Presença digital para pesquisadores · Seja Creator"
+  descricao="Parceria contínua para a pesquisa do seu grupo estar nas redes sociais e plataformas digitais com constância: estratégia, edição, design e comunidade."
+  caminho="/ciencia/presenca-digital-para-pesquisadores/"
+  dados={dados}
+  mensagem={mensagem}
+>
+<style is:inline>
+.pr h1, .pr h2, .pr h3 { text-wrap: balance; }
+.pr .h2 { margin: 0 0 56px; font-size: 52px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #8338EB; }
+.pr .secao { padding: 120px clamp(20px, 5vw, 64px); }
+.pr .caixa { max-width: 1160px; margin: 0 auto; }
+.pr .linha { margin: 0; padding: 22px 0; border-top: 2px solid #E6E3EE; font-size: 21px; line-height: 1.5; }
+.pr .fonte { display: block; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #55526A; }
+.pr .botao { display: inline-block; text-decoration: none; font-size: 18px; font-weight: 700; padding: 18px 32px; border-radius: 999px; }
+.pr .papel { background: #FFFFFF; border-radius: 20px; padding: clamp(24px, 4vw, 40px); display: flex; flex-direction: column; gap: 18px; }
+.pr .papel h3 { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 700; }
+.pr .papel p { margin: 0; padding-top: 16px; border-top: 2px solid #EDE8F7; font-size: 19px; line-height: 1.55; }
+.pr .passo { display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #8338EB; padding-top: 24px; }
+.pr .passo h3 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.pr .passo p { margin: 0; font-size: 19px; line-height: 1.6; }
+.pr .num { margin: 0; font-size: 30px; font-weight: 800; color: #FF006E; line-height: 1; letter-spacing: -0.02em; }
+.pr .num + p { margin: 6px 0 0; font-size: 15px; line-height: 1.35; }
+.pr details { border-top: 2px solid #E6E3EE; padding: 22px 0; }
+.pr details:last-of-type { border-bottom: 2px solid #E6E3EE; }
+.pr summary { list-style: none; cursor: pointer; }
+.pr summary::-webkit-details-marker { display: none; }
+.pr summary h3 { display: inline; margin: 0; font-size: 24px; line-height: 1.3; font-weight: 700; }
+.pr details p { margin: 16px 0 0; font-size: 19px; line-height: 1.65; }
+@media (max-width: 860px) {
+  .pr .h1 { font-size: 40px !important; }
+  .pr .h2 { font-size: 32px; margin-bottom: 40px; }
+  .pr .secao { padding-top: 80px; padding-bottom: 80px; }
+  .pr .linha { font-size: 19px; }
+  .pr .grande { font-size: 48px !important; }
+  .pr .rotulo { font-size: 30px !important; }
+}
+</style>
+<div class="pr">
+
+<section style="background: #5A3EE0 url('/assets/bg1.webp') center / cover no-repeat; color: #FFFFFF; padding: 0 clamp(20px, 5vw, 64px);">
+  <div class="caixa" style="padding: 96px 0 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+      <h1 class="h1" style="margin: 0; font-size: 68px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em;">Presença digital para pesquisadores</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.55; max-width: 580px;">Uma parceria contínua para a pesquisa do seu grupo estar nas redes sociais e nas plataformas digitais com constância, sem virar mais uma sobrecarga na rotina de pesquisa, aula e orientação.</p>
+      <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="align-self: flex-start; background: #FF006E; color: #FFFFFF;">Conversar sobre as redes do meu grupo</a>
+    </div>
+    <img src="/assets/ilustra-home-servico-parceria-v1.svg" width="560" height="420" alt="" aria-hidden="true" style="flex: 1 1 380px; min-width: 0; max-width: 520px; width: 100%; height: auto;">
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="max-width: 900px;">Para quando a pesquisa precisa estar presente, e o tempo não sobra.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); column-gap: 56px;">
+      <p class="linha">O grupo tem perfis parados, ou publica de vez em quando, sem um rumo claro.</p>
+      <p class="linha">A pesquisa já virou livro, podcast, curso ou material didático, e falta um lugar onde tudo isso converse.</p>
+      <p class="linha">Um projeto aprovado precisa manter a divulgação viva durante toda a vigência, e não só no lançamento.</p>
+      <p class="linha">Quem pesquisa quer estar nas redes sem passar as noites aprendendo a editar vídeo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div class="caixa">
+    <h2 class="h2" style="margin-bottom: 20px; color: #1A1A2E;">Cada um com o seu papel</h2>
+    <p style="margin: 0 0 56px; font-size: 21px; line-height: 1.55; max-width: 760px;">A voz e o rigor são de quem pesquisa. A gente não escreve conteúdo, roteiro nem legenda: escuta, transforma o que já existe em formatos e cuida do resto.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 40px;">
+      <div class="papel">
+        <h3 style="color: #8338EB;">Com o grupo</h3>
+        <p>A pesquisa, as ideias e as decisões sobre o que dizer.</p>
+        <p>O texto, a fala e a gravação, no ritmo que cabe na rotina.</p>
+        <p>O rigor científico e a revisão final de cada conteúdo.</p>
+      </div>
+      <div class="papel">
+        <h3 style="color: #FF006E;">Com a Seja</h3>
+        <p>Estratégia e planejamento: para quem, onde, em quais formatos e com que frequência.</p>
+        <p>Edição de vídeo e áudio, design e identidade visual.</p>
+        <p>Publicação, gestão das plataformas e da comunidade, e uma reunião semanal com o grupo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="text-align: center;">Como funciona.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 40px;">
+      <div class="passo"><h3>1. Primeira conversa</h3><p>Entendemos a pesquisa, o grupo, o que já existe e o que vocês querem que aconteça.</p></div>
+      <div class="passo"><h3>2. Estratégia</h3><p>Definimos juntos onde a pesquisa faz sentido estar, em quais formatos e num ritmo possível de manter.</p></div>
+      <div class="passo"><h3>3. Rotina de produção</h3><p>O grupo escreve, fala e grava. A Seja edita, desenha, publica e cuida da comunidade.</p></div>
+      <div class="passo" style="border-top-color: #FB5507;"><h3>4. Reunião semanal</h3><p>Toda semana, conversamos com o grupo sobre o que foi publicado e o que vem a seguir, com <a href="/blog/indicadores-plano-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">indicadores</a> que fazem sentido para a pesquisa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #8338EB; color: #FFFFFF; position: relative; overflow: hidden;">
+  <img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" aria-hidden="true" loading="lazy" style="position: absolute; right: -120px; bottom: -140px; width: 560px; height: auto; opacity: 0.07;">
+  <div class="caixa" style="position: relative;">
+    <h2 class="h2" style="color: #FFFFFF; max-width: 900px;">As plataformas já são onde as pessoas procuram ciência.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px;">
+      <div>
+        <p class="grande" style="margin: 0 0 14px; font-size: 64px; font-weight: 800; line-height: 1;">39,8%</p>
+        <p style="margin: 0 0 14px; font-size: 21px; line-height: 1.5;">Redes sociais, aplicativos de mensagem e plataformas digitais são a principal fonte de informação sobre ciência no Brasil: 39,8% buscam informação nelas com frequência, à frente da TV.</p>
+        <small class="fonte" style="color: #EDE3FF;">Fonte: CGEE (2024), Percepção pública da C&amp;T no Brasil 2023, resumo executivo, p. 13-14.</small>
+      </div>
+      <div>
+        <p class="rotulo" style="margin: 0 0 14px; font-size: 40px; font-weight: 800; line-height: 1.1;">Na avaliação da CAPES</p>
+        <p style="margin: 0 0 14px; font-size: 21px; line-height: 1.5;">As diretrizes da CAPES para o ciclo 2025-2028 citam podcasts, vídeos, canais em plataformas digitais e a disseminação de resultados nas redes sociais entre os produtos de popularização da ciência.</p>
+        <small class="fonte" style="color: #EDE3FF;">Fonte: CAPES, Diretrizes comuns da Avaliação de Permanência, 2025, p. 45.</small>
+      </div>
+    </div>
+    <p style="margin: 56px 0 0; font-size: 21px; line-height: 1.55; max-width: 820px; font-weight: 700;">Plataformas são infraestruturas com interesses próprios. A gente ajuda o grupo a usá-las com consciência, sem correr atrás de cada tendência.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2">Quem caminha com a gente.</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; background: #F5F4F8; border-radius: 20px; padding: clamp(24px, 4vw, 48px);">
+      <img src="/assets/nos-da-docencia-podcast.webp" width="793" height="800" loading="lazy" alt="Maria Cláudia gravando o podcast Nós da Docência" style="flex: 0 1 380px; min-width: 0; width: 100%; max-width: 380px; height: auto; aspect-ratio: 793 / 800; object-fit: cover; object-position: center 30%; border-radius: 16px;">
+      <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+        <h3 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700;">Nós da Docência</h3>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65;">Ecossistema da pesquisadora Maria Cláudia Dal'Igna (Unisinos) sobre a profissão docente, com livro, podcast, formações, redes sociais e uma plataforma de educação continuada, todos partindo da mesma pesquisa. A Seja caminha ao lado desde 2024: a pesquisadora escreve e fala, e a gente cuida de formato, edição, design e comunidade.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px;">
+          <div><p class="num">+ de 70 mil</p><p>visualizações nas plataformas digitais</p></div>
+          <div><p class="num">+ de 500</p><p>exemplares do livro vendidos</p></div>
+          <div><p class="num">+ de 4 mil</p><p>pessoas nas formações</p></div>
+        </div>
+        <small class="fonte">Fonte: Nós da Docência, dados de 2021 a 2025. Resultados do ecossistema; a parceria com a Seja começou em 2024.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div style="max-width: 860px; margin: 0 auto;">
+    <h2 class="h2" style="margin-bottom: 40px;">Perguntas sobre a parceria.</h2>
+    {perguntas.map((p) => (
+      <details>
+        <summary><h3>{p.q}</h3></summary>
+        <p>{p.a}</p>
+      </details>
+    ))}
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também o <a href="/ciencia/curso-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">curso de divulgação científica</a>, o <a href="/ciencia/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a> e <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+  </div>
+</section>
+
+<section class="secao" style="background: #FF006E; color: #FFFFFF; text-align: center;">
+  <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px;">
+    <h2 class="h2" style="color: #FFFFFF; margin: 0;">Vamos pensar a presença da sua pesquisa?</h2>
+    <p style="margin: 0; font-size: 21px; line-height: 1.55;">Conta pra gente o que vocês pesquisam e o que já existe. A primeira conversa é para entender juntos o que faz sentido.</p>
+    <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="background: #FFFFFF; color: #FF006E;">Conversar sobre as redes do meu grupo</a>
+  </div>
+</section>
+
+</div>
+</Base>
