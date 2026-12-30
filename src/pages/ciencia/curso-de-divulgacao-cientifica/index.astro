@@ -1,0 +1,248 @@
+---
+// Página de serviço: curso de divulgação científica para grupos de pesquisa (frente Formação).
+// Termo principal: "curso de divulgação científica". Rascunho no Design
+// ("LP curso de divulgação científica · Seja Creator"). Dados com fonte em
+// notas/dados-com-fonte.md. As perguntas do FAQPage são as mesmas da seção de perguntas.
+import Base from '../../../layouts/Base.astro';
+
+const url = 'https://sejacreator.com.br/ciencia/curso-de-divulgacao-cientifica/';
+const mensagem = 'Oi, Filipe! Vi a página do curso de divulgação científica da Seja e quero conversar sobre uma formação para o meu grupo.';
+const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
+
+const perguntas = [
+  {
+    q: 'Preciso já ter redes sociais ou experiência com conteúdo?',
+    a: 'Não precisa. A formação parte da pesquisa e das pessoas com quem ela precisa conversar. Quem já tem perfis traz o que existe para a conversa.',
+  },
+  {
+    q: 'A formação ensina a viralizar?',
+    a: 'O objetivo é entender o funcionamento das plataformas para decidir com consciência. Os algoritmos mudam o tempo todo, e quem entende a lógica consegue se adaptar sem ficar refém deles.',
+  },
+  {
+    q: 'Quanto tempo dura?',
+    a: 'Depende do grupo e do projeto. Pode ser uma tarde de minicurso ou encontros espaçados ao longo de um período. A gente define junto na primeira conversa.',
+  },
+  {
+    q: 'A formação é presencial ou a distância?',
+    a: 'Pode ser das duas formas. A escolha depende do grupo, da agenda e do que o projeto pede.',
+  },
+  {
+    q: 'Dá para incluir a formação no orçamento de um edital?',
+    a: 'Sim. No Nós em redes, a formação da equipe é uma das etapas previstas no projeto. Se o seu grupo está montando uma proposta, o plano de divulgação científica pode prever a formação desde o início.',
+  },
+  {
+    q: 'Quanto custa?',
+    a: 'O valor depende do formato, do tamanho do grupo e do tempo de formação. Montamos cada proposta depois da primeira conversa.',
+  },
+];
+
+const dados = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': url + '#pagina',
+    url,
+    name: 'Curso de divulgação científica para grupos de pesquisa',
+    inLanguage: 'pt-BR',
+    isPartOf: { '@id': 'https://sejacreator.com.br/#site' },
+    about: { '@id': url + '#servico' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': url + '#servico',
+    name: 'Curso de divulgação científica para grupos de pesquisa',
+    serviceType: 'Formação em divulgação científica',
+    description:
+      'Formação teórico-prática para grupos de pesquisa, programas de pós-graduação e eventos acadêmicos: como as plataformas digitais funcionam e como transformar a pesquisa em conteúdo, com rigor.',
+    provider: { '@id': 'https://sejacreator.com.br/#organizacao' },
+    areaServed: { '@type': 'Country', name: 'Brasil' },
+    audience: { '@type': 'Audience', audienceType: 'Pesquisadores, grupos de pesquisa e programas de pós-graduação' },
+    url,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: perguntas.map((p) => ({
+      '@type': 'Question',
+      name: p.q,
+      acceptedAnswer: { '@type': 'Answer', text: p.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Divulgação científica', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 3, name: 'Curso de divulgação científica', item: url },
+    ],
+  },
+];
+
+const temas = [
+  { cor: '#8338EB', t: 'Como as plataformas funcionam', d: 'Algoritmos, modelo de negócio, infraestrutura e regras de uso. Entender a lógica ajuda a decidir com consciência onde e como estar, em vez de correr atrás de cada mudança.' },
+  { cor: '#FF006E', t: 'Divulgação e comunicação científica', d: 'A diferença entre falar com os pares e incluir as pessoas no debate sobre a ciência. A divulgação busca, nas palavras de Bueno, “democratizar o acesso ao conhecimento científico”.', fonte: 'Fonte: Bueno (2010), Informação & Informação, v. 15, n. esp., p. 5.' },
+  { cor: '#3A86FE', t: 'Formatos antes de plataformas', d: 'Vídeo curto, vídeo longo, podcast, carrossel, texto curto e texto longo: como cada formato circula, o que pede e para que serve. As plataformas copiam umas às outras, e o formato fica.' },
+  { cor: '#FB5507', t: 'O que torna um conteúdo científico', d: 'Cinco critérios para olhar o próprio conteúdo: base, integridade, processo, autoria e rastro, com a fonte indo junto.' },
+  { cor: '#8338EB', t: 'Da pesquisa à plataforma', d: 'Uma dinâmica com a pesquisa de cada pessoa: a pesquisa em uma frase, para quem, para quê e por que esse formato. Depois, uma roda de conversa sobre o que foi preciso cortar e o que a plataforma favoreceu.' },
+];
+---
+<Base
+  titulo="Curso de divulgação científica para grupos de pesquisa"
+  descricao="Formação em divulgação científica para grupos de pesquisa e pós-graduação: como as plataformas funcionam e como transformar a pesquisa em conteúdo."
+  caminho="/ciencia/curso-de-divulgacao-cientifica/"
+  dados={dados}
+  mensagem={mensagem}
+>
+<style is:inline>
+.cd h1, .cd h2, .cd h3 { text-wrap: balance; }
+.cd .h2 { margin: 0 0 56px; font-size: 52px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #8338EB; }
+.cd .secao { padding: 120px clamp(20px, 5vw, 64px); }
+.cd .caixa { max-width: 1160px; margin: 0 auto; }
+.cd .linha { margin: 0; padding: 22px 0; border-top: 2px solid #E6E3EE; font-size: 21px; line-height: 1.5; }
+.cd .fonte { display: block; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #55526A; }
+.cd .botao { display: inline-block; text-decoration: none; font-size: 18px; font-weight: 700; padding: 18px 32px; border-radius: 999px; }
+.cd .tema { display: flex; flex-wrap: wrap; gap: 12px 40px; padding: 28px 0; border-top: 2px solid #DDD7EC; }
+.cd .tema:last-child { border-bottom: 2px solid #DDD7EC; }
+.cd .tema b { flex: 0 0 64px; font-size: 40px; font-weight: 800; line-height: 1; }
+.cd .tema h3 { margin: 0 0 8px; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.cd .tema p { margin: 0; font-size: 19px; line-height: 1.6; }
+.cd .passo { display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #8338EB; padding-top: 24px; }
+.cd .passo h3 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.cd .passo p { margin: 0; font-size: 19px; line-height: 1.6; }
+.cd .historia { display: flex; flex-direction: column; gap: 20px; }
+.cd .historia img { width: 100%; height: auto; aspect-ratio: 980 / 515; object-fit: cover; border-radius: 20px; }
+.cd .historia h3 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.cd .historia p { margin: 0; font-size: 19px; line-height: 1.65; }
+.cd details { border-top: 2px solid #E6E3EE; padding: 22px 0; }
+.cd details:last-of-type { border-bottom: 2px solid #E6E3EE; }
+.cd summary { list-style: none; cursor: pointer; }
+.cd summary::-webkit-details-marker { display: none; }
+.cd summary h3 { display: inline; margin: 0; font-size: 24px; line-height: 1.3; font-weight: 700; }
+.cd details p { margin: 16px 0 0; font-size: 19px; line-height: 1.65; }
+@media (max-width: 860px) {
+  .cd .h1 { font-size: 40px !important; }
+  .cd .h2 { font-size: 32px; margin-bottom: 40px; }
+  .cd .secao { padding-top: 80px; padding-bottom: 80px; }
+  .cd .linha { font-size: 19px; }
+  .cd .numero { font-size: 48px !important; }
+}
+</style>
+<div class="cd">
+
+<section style="background: #5A3EE0 url('/assets/bg1.webp') center / cover no-repeat; color: #FFFFFF; padding: 0 clamp(20px, 5vw, 64px);">
+  <div class="caixa" style="padding: 96px 0 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+      <h1 class="h1" style="margin: 0; font-size: 68px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em;">Curso de divulgação científica para grupos de pesquisa</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.55; max-width: 580px;">Uma formação teórico-prática para o seu grupo entender como as plataformas funcionam e transformar a própria pesquisa em conteúdo, com rigor e sem perder a voz de quem pesquisa.</p>
+      <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="align-self: flex-start; background: #FF006E; color: #FFFFFF;">Conversar sobre uma formação</a>
+    </div>
+    <img src="/assets/ilustra-home-servico-formacao-v1.svg" width="560" height="420" alt="" aria-hidden="true" style="flex: 1 1 380px; min-width: 0; max-width: 520px; width: 100%; height: auto;">
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="max-width: 900px;">Para quem quer comunicar a própria ciência.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); column-gap: 56px;">
+      <p class="linha"><strong>Grupos de pesquisa</strong> que querem começar a divulgar, ou que já têm perfis e querem organizar o que fazem.</p>
+      <p class="linha"><strong>Programas de pós-graduação</strong> que querem preparar docentes e discentes para a interação com a sociedade.</p>
+      <p class="linha"><strong>Equipes de projetos aprovados</strong> que vão executar um plano de divulgação científica e precisam de base para começar.</p>
+      <p class="linha"><strong>Eventos acadêmicos</strong> que querem oferecer um minicurso sobre plataformas digitais e divulgação científica.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div class="caixa">
+    <h2 class="h2" style="margin-bottom: 20px; color: #1A1A2E;">O que a formação trabalha</h2>
+    <p style="margin: 0 0 56px; font-size: 21px; line-height: 1.55; max-width: 760px;">Teoria crítica das plataformas e prática de criação de conteúdo, sempre a partir da pesquisa do próprio grupo.</p>
+    <ol style="margin: 0; padding: 0; list-style: none;">
+      {temas.map((t, i) => (
+        <li class="tema">
+          <b style={`color: ${t.cor};`}>{i + 1}</b>
+          <div style="flex: 1 1 480px; min-width: 0;">
+            <h3>{t.t}</h3>
+            <p>{t.d}</p>
+            {t.fonte && <small class="fonte">{t.fonte}</small>}
+          </div>
+        </li>
+      ))}
+    </ol>
+    <p style="margin: 40px 0 0; font-size: 19px; line-height: 1.65;">Os formatos estão explicados também no texto <a href="/blog/como-escolher-formato-divulgar-pesquisa/" style="font-weight: 700; color: #8338EB;">como escolher o formato para divulgar a sua pesquisa</a>.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="text-align: center;">Como funciona.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 40px;">
+      <div class="passo"><h3>1. Primeira conversa</h3><p>Entendemos o grupo, a pesquisa, o objetivo e o tempo que vocês têm.</p></div>
+      <div class="passo"><h3>2. Formato</h3><p>Definimos o formato a partir do projeto de cada grupo, presencial ou a distância. Já fizemos minicurso e formação em encontros espaçados.</p></div>
+      <div class="passo"><h3>3. Formação</h3><p>Teoria e prática juntas, com exemplos de quem pesquisa e divulga e com a pesquisa do próprio grupo na mesa.</p></div>
+      <div class="passo" style="border-top-color: #FB5507;"><h3>4. Material de apoio</h3><p>Uma página com as referências da formação. Se fizer sentido, seguimos juntos num Projeto ou numa Parceria contínua.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #8338EB; color: #FFFFFF; position: relative; overflow: hidden;">
+  <img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" aria-hidden="true" loading="lazy" style="position: absolute; right: -120px; bottom: -140px; width: 560px; height: auto; opacity: 0.07;">
+  <div class="caixa" style="position: relative;">
+    <h2 class="h2" style="color: #FFFFFF; max-width: 900px; margin-left: auto; margin-right: auto; text-align: center;">Divulgar passou a contar, e pouca gente teve onde aprender.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px;">
+      <div>
+        <p class="numero" style="margin: 0 0 14px; font-size: 64px; font-weight: 800; line-height: 1;">82,5%</p>
+        <p style="margin: 0 0 14px; font-size: 21px; line-height: 1.5;">dos pesquisadores envolvidos com divulgação científica na USP, Unesp e Unicamp nunca receberam treinamento pra comunicar ciência.</p>
+        <small class="fonte" style="color: #EDE3FF;">Fonte: pesquisa de Natália Flores e Germana Barata (Labjor/Unicamp, 2019), com 167 pesquisadores.</small>
+      </div>
+      <div>
+        <p class="numero" style="margin: 0 0 14px; font-size: 64px; font-weight: 800; line-height: 1;">3 quesitos</p>
+        <p style="margin: 0 0 14px; font-size: 21px; line-height: 1.5;">avaliam cada programa de pós-graduação na CAPES: estrutura do programa; formação discente, pesquisa e produção intelectual; impacto e inovação.</p>
+        <small class="fonte" style="color: #EDE3FF;">Fonte: CAPES, Portaria nº 109/2025, art. 12.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2">Histórias que ajudamos a contar.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 56px;">
+      <div class="historia">
+        <img src="/assets/semidiscom.webp" width="980" height="515" loading="lazy" alt="Filipe com participantes do minicurso Plataformas digitais a seu favor, no VII Semidiscom">
+        <h3>Minicurso no VII Semidiscom</h3>
+        <p>“Plataformas digitais a seu favor: teoria e prática para a divulgação científica”, ministrado por Filipe Severo no PPGCOM/UFRGS, em outubro de 2026. Uma tarde de leitura crítica das plataformas e da dinâmica da pesquisa à plataforma. As referências estão na <a href="/aula/" style="font-weight: 700; color: #8338EB;">página de apoio da aula</a>.</p>
+      </div>
+      <div class="historia">
+        <img src="/assets/nos-em-redes.webp" width="360" height="250" loading="lazy" alt="Participantes do 1º Seminário Nós em redes">
+        <h3>Formação com o Grupo Lola</h3>
+        <p>A formação da equipe abriu o Nós em redes, projeto do Grupo Lola (Unisinos) aprovado no edital FAPERGS 06/2025, que a Seja executa em seis etapas até 2028. Veja como funciona o <a href="/ciencia/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div style="max-width: 860px; margin: 0 auto;">
+    <h2 class="h2" style="margin-bottom: 40px;">Perguntas sobre a formação.</h2>
+    {perguntas.map((p) => (
+      <details>
+        <summary><h3>{p.q}</h3></summary>
+        <p>{p.a}</p>
+      </details>
+    ))}
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+  </div>
+</section>
+
+<section class="secao" style="background: #FF006E; color: #FFFFFF; text-align: center;">
+  <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px;">
+    <h2 class="h2" style="color: #FFFFFF; margin: 0;">Vamos pensar a formação do seu grupo?</h2>
+    <p style="margin: 0; font-size: 21px; line-height: 1.55;">Conta pra gente quem é o grupo e o que vocês pesquisam. A primeira conversa é para entender juntos o que faz sentido.</p>
+    <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="background: #FFFFFF; color: #FF006E;">Conversar sobre uma formação</a>
+  </div>
+</section>
+
+</div>
+</Base>
