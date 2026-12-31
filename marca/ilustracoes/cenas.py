@@ -267,6 +267,40 @@ def home_servico_formacao():
                   notebook_costas(150, 290, 100, 64))
 
 
+def identidade_topo():
+    """/ciencia/identidade-visual-para-grupos-de-pesquisa/, primeiro bloco: a identidade
+    do grupo montada no painel (logo, tipografia, paleta) e já aplicada num post e num
+    banner científico. A pesquisadora pensa; a pessoa da Seja apresenta e aponta para o
+    painel. Fundo: bg1, então nada de roupa roxa."""
+    W, H = 1200, 660
+    c = []
+    painel = (380, 40, 440, 290)
+    # fios do painel até as aplicações
+    c.append(fio(380, 185, 236, 250, curva=0.2))
+    c.append(fio(820, 185, 968, 240, curva=-0.2))
+    c.append(painel_identidade(*painel))
+    # aplicação 1: post para redes
+    c.append(icone_post(130, 250, 190, 150))
+    # aplicação 2: banner científico (documento alto com a faixa da paleta)
+    c.append(f'<rect x="900" y="200" width="150" height="210" rx="16" fill="{BRANCO}"/>'
+             f'<rect x="900" y="200" width="150" height="42" rx="16" fill="{ROXO}"/>'
+             f'<rect x="900" y="226" width="150" height="16" fill="{ROXO}"/>'
+             f'<rect x="920" y="262" width="110" height="10" rx="5" fill="{TEXTO}"/>'
+             f'<rect x="920" y="284" width="50" height="60" rx="8" fill="{LILAS}"/>'
+             f'<rect x="980" y="284" width="50" height="60" rx="8" fill="{ROSA_CLARO}"/>'
+             f'<rect x="920" y="360" width="110" height="8" rx="4" fill="{LILAS_MEDIO}"/>'
+             f'<rect x="920" y="378" width="80" height="8" rx="4" fill="{LILAS_MEDIO}"/>')
+    c.append(brilhos(820, 40, AMARELO, 3, -60, 50, 18, 24, 8))
+    c.append(brilhos(1060, 210, AMARELO, 2, -40, 40, 20, 24, 8))
+    # pessoas: quem fala por último
+    c.append(pessoa(360, 450, 0.8, PELES["clara"], AMARELO, "comprido", CABELO_CASTANHO, oculos=TEXTO, pose="queixo"))
+    c.append(pessoa(830, 452, 0.8, PELES["escura"], ROSA, "curto", TEXTO, barba=True, pose="fala", espelhar=True))
+    c.append(mesa(170, 600, 860, 200))
+    c.append(caneca(950, 528, AMARELO))
+    c.append(notebook_costas(600, 496, 170, 112))
+    return W, H, "".join(c), "#5A3EE0"
+
+
 CENAS = {
     "ilustra-home-topo-v2": home_topo,
     "ilustra-home-conversa-v1": home_conversa,
@@ -289,6 +323,7 @@ CENAS = {
     "ilustra-ciencia-capes-artigo-v1": capes_artigo,
     "ilustra-ciencia-capes-coleta-v1": capes_coleta,
     "ilustra-ciencia-capes-quadrienal-v1": capes_quadrienal,
+    "ilustra-identidade-topo-v1": identidade_topo,
 }
 
 
