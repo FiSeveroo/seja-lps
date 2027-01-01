@@ -5,7 +5,7 @@ export const autores = {
     nomeCompleto: 'Filipe Machado Leal Severo',
     frase: 'Estratégia e pesquisa',
     cargo: 'Pesquisador em comunicação e plataformas digitais',
-    bio: 'Filipe Severo é pesquisador e mestre em Comunicação Social pela PUCRS. Há dez anos trabalha com conteúdo para plataformas digitais e hoje se dedica à divulgação científica. Fundou a Classe Creator, que estuda e forma quem trabalha na produção cultural das plataformas.',
+    bio: 'Filipe Severo é pesquisador e mestre em Comunicação Social pela PUCRS. Há dez anos trabalha com conteúdo para plataformas digitais e hoje se dedica à divulgação científica. É membro fundador da Classe Creator, que estuda e forma quem trabalha na produção cultural das plataformas.',
     // Página de autor no site (aparece nos posts e nos dados estruturados)
     pagina: '/autor/filipe-severo/' as string | undefined,
     foto: '/assets/filipe-severo.webp',
@@ -13,6 +13,7 @@ export const autores = {
       'http://lattes.cnpq.br/1675366659630964',
       'https://www.linkedin.com/in/filipe-severo/',
       'https://www.instagram.com/severo_filipe/',
+      'https://orcid.org/0009-0000-7838-3601',
     ],
   },
   'igor-da-silva': {
