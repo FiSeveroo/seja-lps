@@ -1,0 +1,212 @@
+---
+// Página de serviço: identidade visual para grupos de pesquisa (frente Projeto).
+// Termos: "identidade visual para grupos de pesquisa", "logo para grupo de pesquisa",
+// laboratório e núcleo. Rascunho no Design ("LP identidade visual para grupos de pesquisa · Seja Creator").
+// As perguntas do FAQPage são as mesmas da seção de perguntas.
+import Base from '../../../layouts/Base.astro';
+
+const url = 'https://sejacreator.com.br/ciencia/identidade-visual-para-grupos-de-pesquisa/';
+const mensagem = 'Oi, Filipe! Vi a página de identidade visual para grupos de pesquisa da Seja e quero conversar sobre a identidade do meu grupo.';
+const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
+
+const perguntas = [
+  {
+    q: 'O grupo já tem um logo. Dá para aproveitar?',
+    a: 'Dá. Se o logo funciona e o grupo se reconhece nele, partimos dele e construímos o resto do sistema em volta: cores, fontes, modelos e manual.',
+  },
+  {
+    q: 'Vamos conseguir editar os modelos sozinhos?',
+    a: 'Sim. Os modelos são entregues no Canva, editáveis, para o grupo trocar texto e imagem sem precisar de designer a cada post ou apresentação.',
+  },
+  {
+    q: 'Quanto tempo leva?',
+    a: 'Na nossa experiência, de 15 a 45 dias, conforme o tamanho do pacote e o ritmo das conversas com o grupo. A gente combina o cronograma na primeira conversa, pensando nas datas que importam para vocês, como um evento ou o lançamento de um perfil.',
+  },
+  {
+    q: 'E depois da identidade?',
+    a: 'O grupo pode seguir sozinho com os modelos ou caminhar com a gente na presença digital, com estratégia, edição, publicação e reunião semanal.',
+  },
+  {
+    q: 'Quanto custa?',
+    a: 'O valor depende do que entra no pacote: só o logo e a paleta, ou o sistema completo com modelos para redes e materiais acadêmicos. Montamos cada proposta depois da primeira conversa.',
+  },
+];
+
+const dados = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': url + '#pagina',
+    url,
+    name: 'Identidade visual para grupos de pesquisa',
+    inLanguage: 'pt-BR',
+    isPartOf: { '@id': 'https://sejacreator.com.br/#site' },
+    about: { '@id': url + '#servico' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': url + '#servico',
+    name: 'Identidade visual para grupos de pesquisa',
+    serviceType: 'Criação de identidade visual',
+    description:
+      'Identidade visual para grupos de pesquisa, laboratórios e núcleos: logo e versões, paleta e tipografia com manual de uso, modelos para redes no Canva e materiais acadêmicos como slides e banner científico.',
+    provider: { '@id': 'https://sejacreator.com.br/#organizacao' },
+    areaServed: { '@type': 'Country', name: 'Brasil' },
+    audience: { '@type': 'Audience', audienceType: 'Grupos de pesquisa, laboratórios e núcleos de pesquisa' },
+    url,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: perguntas.map((p) => ({
+      '@type': 'Question',
+      name: p.q,
+      acceptedAnswer: { '@type': 'Answer', text: p.a },
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Divulgação científica', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 3, name: 'Identidade visual para grupos de pesquisa', item: url },
+    ],
+  },
+];
+
+const entregas = [
+  { cor: '#8338EB', t: 'Logo e versões', d: 'Logo principal, versões horizontal e vertical, símbolo e aplicações em fundo claro e escuro.' },
+  { cor: '#FF006E', t: 'Paleta e tipografia', d: 'Cores e fontes do grupo, com um manual de uso que mostra como aplicar cada elemento.' },
+  { cor: '#3A86FE', t: 'Modelos para redes', d: 'Modelos de post, carrossel e capa no Canva, para o grupo publicar com constância e a mesma cara.' },
+  { cor: '#FB5507', t: 'Materiais acadêmicos', d: 'Modelo de slides, banner científico, papelaria e assinatura de e-mail.' },
+];
+---
+<Base
+  titulo="Identidade visual para grupos de pesquisa"
+  descricao="Logo, paleta, tipografia e modelos no Canva para o seu grupo de pesquisa, laboratório ou núcleo ter a mesma cara nas redes, nos slides e nos banners."
+  caminho="/ciencia/identidade-visual-para-grupos-de-pesquisa/"
+  dados={dados}
+  mensagem={mensagem}
+>
+<style is:inline>
+.iv h1, .iv h2, .iv h3 { text-wrap: balance; }
+.iv .h2 { margin: 0 0 56px; font-size: 52px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em; color: #8338EB; }
+.iv .secao { padding: 120px clamp(20px, 5vw, 64px); }
+.iv .caixa { max-width: 1160px; margin: 0 auto; }
+.iv .linha { margin: 0; padding: 22px 0; border-top: 2px solid #E6E3EE; font-size: 21px; line-height: 1.5; }
+.iv .botao { display: inline-block; text-decoration: none; font-size: 18px; font-weight: 700; padding: 18px 32px; border-radius: 999px; }
+.iv .entrega { background: #FFFFFF; border-radius: 20px; padding: clamp(24px, 4vw, 36px); border-top: 8px solid #8338EB; }
+.iv .entrega h3 { margin: 0 0 12px; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.iv .entrega p { margin: 0; font-size: 19px; line-height: 1.6; }
+.iv .passo { display: flex; flex-direction: column; gap: 12px; border-top: 6px solid #8338EB; padding-top: 24px; }
+.iv .passo h3 { margin: 0; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.iv .passo p { margin: 0; font-size: 19px; line-height: 1.6; }
+.iv details { border-top: 2px solid #E6E3EE; padding: 22px 0; }
+.iv details:last-of-type { border-bottom: 2px solid #E6E3EE; }
+.iv summary { list-style: none; cursor: pointer; }
+.iv summary::-webkit-details-marker { display: none; }
+.iv summary h3 { display: inline; margin: 0; font-size: 24px; line-height: 1.3; font-weight: 700; }
+.iv details p { margin: 16px 0 0; font-size: 19px; line-height: 1.65; }
+@media (max-width: 860px) {
+  .iv .h1 { font-size: 40px !important; }
+  .iv .h2 { font-size: 32px; margin-bottom: 40px; }
+  .iv .secao { padding-top: 80px; padding-bottom: 80px; }
+  .iv .linha { font-size: 19px; }
+}
+</style>
+<div class="iv">
+
+<section style="background: #5A3EE0 url('/assets/bg1.webp') center / cover no-repeat; color: #FFFFFF; padding: 0 clamp(20px, 5vw, 64px);">
+  <div class="caixa" style="padding: 96px 0 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 28px;">
+      <h1 class="h1" style="margin: 0; font-size: 68px; line-height: 1.08; font-weight: 700; letter-spacing: -0.025em;">Identidade visual para grupos de pesquisa</h1>
+      <p style="margin: 0; font-size: 21px; line-height: 1.55; max-width: 580px;">Logo, cores, tipografia e modelos prontos para o seu grupo, laboratório ou núcleo se apresentar com a mesma cara nas redes, nos slides, nos banners e nos documentos.</p>
+      <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="align-self: flex-start; background: #FF006E; color: #FFFFFF;">Conversar sobre a identidade do meu grupo</a>
+    </div>
+    <img src="/assets/ilustra-identidade-topo-v1.svg" width="1200" height="660" alt="Uma pesquisadora e um designer diante de um painel com o logo, a tipografia e a paleta de um grupo, já aplicados num post e num banner científico." style="flex: 1 1 420px; min-width: 0; max-width: 580px; width: 100%; height: auto;">
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="max-width: 900px;">Para quando cada material sai com uma cara diferente.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); column-gap: 56px;">
+      <p class="linha">O grupo ainda não tem logo, ou tem um feito às pressas, que ninguém sabe onde está o arquivo.</p>
+      <p class="linha">Cada pessoa monta slides, posts e banners do seu jeito, e o grupo não parece um grupo.</p>
+      <p class="linha">O laboratório ou núcleo vai abrir perfis nas redes ou um site e quer começar com uma base.</p>
+      <p class="linha">Vem aí um congresso, e o banner científico e a apresentação precisam mostrar de onde vem a pesquisa.</p>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div class="caixa">
+    <h2 class="h2" style="margin-bottom: 20px; color: #1A1A2E;">O que entra na identidade</h2>
+    <p style="margin: 0 0 56px; font-size: 21px; line-height: 1.55; max-width: 760px;">Um sistema completo, para o grupo usar no dia a dia sem depender de ninguém.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 32px;">
+      {entregas.map((e) => (
+        <div class="entrega" style={`border-top-color: ${e.cor};`}><h3>{e.t}</h3><p>{e.d}</p></div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2" style="text-align: center;">Como funciona.</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 40px;">
+      <div class="passo"><h3>1. Primeira conversa</h3><p>Conhecemos a pesquisa, a história do grupo, quem participa e onde a identidade vai aparecer.</p></div>
+      <div class="passo"><h3>2. Proposta</h3><p>Criamos a identidade a partir do que o grupo pesquisa, sem clichês genéricos de ciência.</p></div>
+      <div class="passo"><h3>3. Ajustes juntos</h3><p>O grupo comenta e a gente ajusta. Na nossa experiência, são de duas a quatro rodadas até a identidade representar quem vocês são.</p></div>
+      <div class="passo" style="border-top-color: #FB5507;"><h3>4. Entrega</h3><p>Arquivos do logo, manual de uso e modelos editáveis no Canva, prontos para o grupo usar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #8338EB; color: #FFFFFF; position: relative; overflow: hidden;">
+  <img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" aria-hidden="true" loading="lazy" style="position: absolute; right: -120px; bottom: -140px; width: 560px; height: auto; opacity: 0.07;">
+  <div style="max-width: 900px; margin: 0 auto; position: relative; text-align: center; display: flex; flex-direction: column; gap: 28px; align-items: center;">
+    <h2 class="h2" style="color: #FFFFFF; margin: 0;">A identidade nasce da pesquisa.</h2>
+    <p style="margin: 0; font-size: 21px; line-height: 1.6;">Tubo de ensaio, átomo e lâmpada servem para qualquer grupo, e por isso não contam a história de nenhum. A gente parte do tema, do território e das pessoas da pesquisa para chegar a uma identidade que só o seu grupo tem.</p>
+    <p style="margin: 0; font-size: 21px; line-height: 1.6;">Ela é o começo da presença do grupo nas plataformas: os modelos já saem prontos para os formatos em que a pesquisa vai circular.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="caixa">
+    <h2 class="h2">Histórias que ajudamos a contar.</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; background: #F5F4F8; border-radius: 20px; padding: clamp(24px, 4vw, 48px);">
+      <img src="/assets/nos-da-docencia-gravacao.webp" width="793" height="800" loading="lazy" alt="Gravação em estúdio do Nós da Docência" style="flex: 0 1 380px; min-width: 0; width: 100%; max-width: 380px; height: auto; aspect-ratio: 793 / 800; object-fit: cover; object-position: center 40%; border-radius: 16px;">
+      <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+        <h3 style="margin: 0; font-size: 30px; line-height: 1.2; font-weight: 700;">Nós da Docência</h3>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65;">A marca do Nós da Docência, ecossistema da pesquisadora Maria Cláudia Dal'Igna (Unisinos) sobre a profissão docente, é criação da Seja. Desde 2024, construímos com ela também o site, as redes e os materiais, e a mesma identidade aparece no podcast, no livro, nas formações e na plataforma de educação continuada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" style="background: #F5F4F8;">
+  <div style="max-width: 860px; margin: 0 auto;">
+    <h2 class="h2" style="margin-bottom: 40px;">Perguntas sobre a identidade visual.</h2>
+    {perguntas.map((p) => (
+      <details>
+        <summary><h3>{p.q}</h3></summary>
+        <p>{p.a}</p>
+      </details>
+    ))}
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também a <a href="/ciencia/presenca-digital-para-pesquisadores/" style="font-weight: 700; color: #8338EB;">presença digital para pesquisadores</a> e <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+  </div>
+</section>
+
+<section class="secao" style="background: #FF006E; color: #FFFFFF; text-align: center;">
+  <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 28px;">
+    <h2 class="h2" style="color: #FFFFFF; margin: 0;">Vamos dar uma cara para o seu grupo?</h2>
+    <p style="margin: 0; font-size: 21px; line-height: 1.55;">Conta pra gente o que o grupo pesquisa e onde a identidade vai aparecer. A primeira conversa é para entender juntos o que faz sentido.</p>
+    <a class="botao" href={whatsapp} target="_blank" rel="noopener" style="background: #FFFFFF; color: #FF006E;">Conversar sobre a identidade do meu grupo</a>
+  </div>
+</section>
+
+</div>
+</Base>

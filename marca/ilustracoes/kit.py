@@ -366,3 +366,26 @@ def trilha(pontos, cor=ROXO, marcos=(ROSA, AMARELO, LARANJA, AZUL), bandeira=ROS
     out += (f'<path d="M {xf} {yf} L {xf} {yf-h:.0f}" stroke="{TEXTO}" stroke-width="{max(espessura*0.7,3):.0f}" stroke-linecap="round"/>'
             f'<path d="M {xf} {yf-h:.0f} L {xf+h*0.8:.0f} {yf-h*0.78:.0f} L {xf} {yf-h*0.55:.0f} Z" fill="{bandeira}"/>')
     return out
+
+
+def painel_identidade(x, y, w=360, h=240, fundo=BRANCO):
+    """Painel de identidade visual: o logo do grupo (símbolo chapado), a paleta em amostras
+    e duas barras de tipografia. Para cenas de identidade visual e marca."""
+    r = min(w, h) * 0.2
+    cx, cy = x + w * 0.27, y + h * 0.42
+    out = (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{w*0.06:.0f}" fill="{fundo}"/>'
+           # logo: círculo com uma folha/onda e um ponto
+           f'<circle cx="{cx:.0f}" cy="{cy:.0f}" r="{r:.0f}" fill="{ROXO}"/>'
+           f'<path d="M {cx-r*0.62:.0f} {cy+r*0.2:.0f} Q {cx-r*0.1:.0f} {cy-r*0.75:.0f} {cx+r*0.62:.0f} {cy-r*0.1:.0f} '
+           f'Q {cx+r*0.05:.0f} {cy+r*0.1:.0f} {cx-r*0.62:.0f} {cy+r*0.2:.0f} Z" fill="{AMARELO}"/>'
+           f'<circle cx="{cx+r*0.25:.0f}" cy="{cy+r*0.45:.0f}" r="{r*0.18:.0f}" fill="{ROSA}"/>')
+    # tipografia: uma barra grossa e uma fina
+    tx = x + w * 0.52
+    out += (f'<rect x="{tx:.0f}" y="{y+h*0.26:.0f}" width="{w*0.36:.0f}" height="{h*0.1:.0f}" rx="{h*0.05:.0f}" fill="{TEXTO}"/>'
+            f'<rect x="{tx:.0f}" y="{y+h*0.44:.0f}" width="{w*0.28:.0f}" height="{h*0.06:.0f}" rx="{h*0.03:.0f}" fill="{LILAS_MEDIO}"/>')
+    # paleta
+    cores = [ROXO, ROSA, AZUL, LARANJA, AMARELO]
+    passo = w * 0.8 / len(cores)
+    for i, cor in enumerate(cores):
+        out += f'<circle cx="{x + w*0.1 + passo*(i+0.5):.0f}" cy="{y+h*0.8:.0f}" r="{min(passo*0.36, h*0.09):.0f}" fill="{cor}"/>'
+    return out
