@@ -116,6 +116,17 @@ Dados do lote 1 de 2026-11-24 (posts sobre podcast científico, comunicação ci
 | Cientistas não deveriam ter de fazer tudo sozinhos (posição de especialistas). | Fähnrich, Weitkamp e Kupper (2023), PUS 32(5), p. 616. |
 | Três barreiras: formação, tempo e recompensa (síntese dos autores). | Palmer e Schibeci (2014), p. 522-523. |
 
+
+Dados do post "Banner científico: como fazer um pôster que as pessoas param para ler" (rascunho de 01/01/2027). Fontes fichadas em 01/01/2027 a partir de textos completos em acesso aberto (estudos/ no projeto), sem apud.
+
+| Dado (redação do post) | Fonte |
+|---|---|
+| Revisão sistemática com 396 artigos; entre os 84 de orientação, 91% falam em chamar a atenção, 87% em apoiar-se no visual, 86% em "menos é mais", 80% em pouco texto, 70% em destacar a mensagem principal e 77% na ordem introdução, métodos, resultados e discussão. Orientações são, em sua maioria, opinião de especialistas. | Peeters et al. (2025), Innovations in Pharmacy 16(3), Resultados e Tabela 1. |
+| Nenhum modelo de pôster aceito como padrão; incluir algumas referências; QR code para métodos e referências, sem precisar abrir o link para entender a mensagem; regra de "10 por 10" (síntese dos autores). | Peeters et al. (2025), Discussão e Recomendações. |
+| 103 pôsteres num congresso de câncer na Dinamarca (2024): primeira impressão média de 32,5 (#BetterPoster) contra 25,7 (clássico), escala de 0 a 50; os dois formatos chegam a notas altas quando bem pensados; mensagem no topo. | Bentsen e Østergaard (2025), Journal of Cancer Education, DOI 10.1007/s13187-025-02622-1. |
+| 34 autores de pôsteres no Reino Unido (2007-2008): 94% veem imagem e composição como o que chama a atenção; 73% lembram mais da imagem que do conteúdo; 73% conversaram com o autor e 30% continuaram a conversa depois. | Rowe e Ilic (2009), BMC Medical Education 9, 71, Resultados e Tabelas 1 e 2. |
+| 90 pesquisadores das ciências da vida: dois a três dias por pôster, cerca de metade em design; 67% sem nenhum retorno; 51% usam programas de vetor e 31% PowerPoint. Entre 23 entrevistados, 17 partiram de pôster antigo e nenhum teve formação em design ou preparo de pôster. | Jambor (2023), Frontiers in Bioinformatics 3, 1216139, Resultados. |
+
 ## Referências (ABNT)
 
 COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR (Brasil). Portaria nº 109, de 25 de abril de 2025. Disciplina o processo de Avaliação de Permanência dos Programas de Pós-Graduação stricto sensu no país. Brasília, DF: CAPES, 2025.
