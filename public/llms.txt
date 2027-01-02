@@ -6,10 +6,11 @@ Sócios: Filipe Severo (estratégia e pesquisa) e Igor da Silva (criação e tec
 
 ## Como a Seja trabalha
 
-- Projeto: trabalho com escopo e prazo definidos, para objetivos específicos como lançamento, edital, campanha ou base inicial.
-- Parceria contínua: caminhada de longo prazo com pesquisadores, grupos de pesquisa, programas de pós-graduação e projetos de pesquisa. Estratégia, planejamento, criação e gestão das plataformas.
-- Editais: construção, junto com quem pesquisa, do plano de divulgação científica e impacto social da proposta, do documento para o edital ao trabalho contínuo depois da aprovação.
+- Lançamentos e campanhas: trabalho com escopo e prazo definidos para um momento específico, como o lançamento de um livro ou de um projeto, uma campanha ou a base inicial de um canal.
+- Presença digital: caminhada de longo prazo com pesquisadores, grupos de pesquisa, programas de pós-graduação e projetos de pesquisa. Estratégia, planejamento, criação e gestão das plataformas.
+- Plano de divulgação para editais: construção, junto com quem pesquisa, do plano de divulgação científica e impacto social da proposta, do documento para o edital ao trabalho contínuo depois da aprovação.
 - Formação: para quem quer aprender a comunicar a própria ciência, individualmente ou em grupo de pesquisa.
+- Identidade visual: logo, cores, tipografia e modelos no Canva para o grupo de pesquisa, laboratório ou núcleo ter a mesma cara nas redes, nos slides e nos banners.
 
 ## Páginas
 
@@ -17,7 +18,7 @@ Sócios: Filipe Severo (estratégia e pesquisa) e Igor da Silva (criação e tec
 - [Divulgação científica](https://sejacreator.com.br/ciencia/): por que comunicar ciência deixou de ser opcional, dados com fonte, como a Seja caminha ao lado de quem pesquisa e perguntas frequentes sobre planos de divulgação, editais, formação e a primeira conversa.
 - [Plano de divulgação científica para editais](https://sejacreator.com.br/ciencia/plano-de-divulgacao-cientifica/): como a Seja constrói com o grupo o plano de divulgação científica da proposta e o executa depois da aprovação, o que o plano responde, como os editais e a CAPES avaliam a divulgação, a história do Nós em redes e perguntas frequentes.
 - [Curso de divulgação científica para grupos de pesquisa](https://sejacreator.com.br/ciencia/curso-de-divulgacao-cientifica/): a formação teórico-prática da Seja para grupos de pesquisa, programas de pós-graduação e eventos acadêmicos, o que ela trabalha, como funciona, o minicurso no VII Semidiscom, a formação com o Grupo Lola e perguntas frequentes.
-- [Presença digital para pesquisadores](https://sejacreator.com.br/ciencia/presenca-digital-para-pesquisadores/): a parceria contínua da Seja com pesquisadoras e pesquisadores (e também grupos de pesquisa) nas redes sociais e plataformas digitais, a divisão de papéis (o texto e o rigor ficam com quem pesquisa), como funciona, a história do Nós da Docência e perguntas frequentes.
+- [Presença digital para pesquisadores](https://sejacreator.com.br/ciencia/presenca-digital-para-pesquisadores/): o serviço de presença digital da Seja, um acompanhamento contínuo de pesquisadoras e pesquisadores (e também grupos de pesquisa) nas redes sociais e plataformas digitais, a divisão de papéis (o texto e o rigor ficam com quem pesquisa), como funciona, a história do Nós da Docência e perguntas frequentes.
 - [Identidade visual para grupos de pesquisa](https://sejacreator.com.br/ciencia/identidade-visual-para-grupos-de-pesquisa/): logo e versões, paleta e tipografia com manual de uso, modelos para redes no Canva e materiais acadêmicos (slides, banner científico) para grupos de pesquisa, laboratórios e núcleos; como funciona e perguntas frequentes.
 - [Filipe Severo](https://sejacreator.com.br/autor/filipe-severo/): página do sócio responsável por estratégia e pesquisa, com formação, pesquisa de mestrado, trajetória e textos no blog.
 - [Blog](https://sejacreator.com.br/blog/): textos da Seja sobre divulgação científica nas plataformas digitais.

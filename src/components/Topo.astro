@@ -1,24 +1,33 @@
 ---
-// Cabeçalho das páginas, no mesmo desenho do topo da home.
-// Usado no blog (Base.astro) e em /ciencia/. A mensagem do WhatsApp muda com a página.
+// Cabeçalho único do site (home, /ciencia/, páginas de serviço, blog, autor).
+// O item da página atual aparece marcado e sem link; nas subpáginas, o item da seção fica marcado.
+// A mensagem do WhatsApp muda com a página.
 const {
   mensagem = 'Oi, Filipe! Li o blog da Seja e quero falar com um especialista sobre a divulgação da minha pesquisa.',
 } = Astro.props;
 const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
+const caminho = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : Astro.url.pathname + '/';
+const itens = [
+  { href: '/', texto: 'Início', secao: (c) => c === '/' },
+  { href: '/ciencia/', texto: 'Serviços', secao: (c) => c.startsWith('/ciencia/') },
+  { href: '/#historias', texto: 'Histórias', secao: () => false },
+  { href: '/blog/', texto: 'Blog', secao: (c) => c.startsWith('/blog/') || c.startsWith('/autor/') },
+  { href: '/#feito-por', texto: 'Quem somos', secao: () => false },
+].map((i) => ({ ...i, atual: i.href === caminho, naSecao: i.secao(caminho) }));
 ---
 <header class="topo margem">
   <a href="/" aria-label="Seja Creator, início" class="simbolo"><img src="/assets/Simbolo_SEJA_BRANCO.webp" alt="" width="36" height="38"></a>
   <nav aria-label="Páginas" class="links">
-    <a href="/">Início</a>
-    <a href="/ciencia/">Divulgação científica</a>
-    <a href="/blog/">Blog</a>
+    {itens.map((i) => i.atual
+      ? <span class="ativo" aria-current="page">{i.texto}</span>
+      : <a href={i.href} class={i.naSecao ? 'ativo' : undefined} aria-current={i.naSecao ? 'true' : undefined}>{i.texto}</a>)}
   </nav>
   <details class="menu-mobile">
     <summary aria-label="Abrir menu"><span class="hamburguer" aria-hidden="true"><span></span><span></span><span></span></span><span class="sr">Menu</span></summary>
     <nav aria-label="Menu">
-      <a href="/">Início</a>
-      <a href="/ciencia/">Divulgação científica</a>
-      <a href="/blog/">Blog</a>
+      {itens.map((i) => i.atual
+        ? <span class="ativo" aria-current="page">{i.texto}</span>
+        : <a href={i.href} class={i.naSecao ? 'ativo' : undefined} aria-current={i.naSecao ? 'true' : undefined}>{i.texto}</a>)}
     </nav>
   </details>
   <a class="cta" href={whatsapp} target="_blank" rel="noopener">Falar com especialista</a>
@@ -31,6 +40,7 @@ const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensag
 .links { display: flex; gap: 32px; font-size: 17px; font-weight: 600; }
 .links a { text-decoration: none; }
 .links a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.links .ativo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .cta { background: #FFFFFF; color: #8338EB; padding: 10px 22px; border-radius: 999px; font-weight: 800; font-size: 15px; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .menu-mobile { display: none; }
 .menu-mobile summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px}
@@ -47,7 +57,8 @@ const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensag
 @media (prefers-reduced-motion:reduce){.hamburguer span{transition:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .menu-mobile nav { position: absolute; left: 0; right: 0; top: 100%; z-index: 20; background: #8338EB; display: flex; flex-direction: column; padding: 8px clamp(20px, 5vw, 64px) 24px; border-top: 2px solid rgba(255, 255, 255, 0.25); }
-.menu-mobile nav a { color: #FFFFFF; text-decoration: none; font-size: 22px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
+.menu-mobile nav a, .menu-mobile nav span { color: #FFFFFF; text-decoration: none; font-size: 22px; font-weight: 700; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.2); }
+.menu-mobile nav .ativo { color: #FFBE0C; }
 @media (max-width: 860px) {
   .links, .cta { display: none; }
   .menu-mobile { display: block; }
