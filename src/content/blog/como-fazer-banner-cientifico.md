@@ -3,11 +3,10 @@ titulo: "Banner científico: como fazer um pôster que as pessoas param para ler
 tituloBusca: "Como fazer um banner científico"
 linhaFina: "O que a pesquisa sobre pôsteres acadêmicos diz sobre mensagem, texto, imagens e apresentação, num passo a passo para o próximo congresso."
 descricao: "Veja como fazer um banner científico: normas do evento, mensagem principal, pouco texto, figuras, QR code, revisão e apresentação, com base em pesquisas."
-data: 2027-01-05
+data: 2027-01-01
 autor: filipe-severo
 capa: ./imagens/banner-capa.webp
 capaAlt: "Ilustração de três banners científicos em cavaletes numa sala de congresso; duas pessoas param diante do banner do meio, que tem um título em destaque, um gráfico de barras colorido e um QR code, e uma delas aponta para o gráfico"
-rascunho: true
 temas: ["banner científico", "pôster científico", "banner acadêmico", "congresso", "comunicação científica"]
 ---
 
