@@ -2,6 +2,7 @@
 import DoBlog from '../components/DoBlog.astro';
 import Historias from '../components/Historias.astro';
 import Editais from '../components/Editais.astro';
+import Topo from '../components/Topo.astro';
 ---
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -169,34 +170,13 @@ details[open] .mais .vertical{display:none}
   .ilustra-topo{margin-top:48px !important}
   .ilustra-conversa{max-width:320px !important}
 }
+.margem{padding-left:clamp(20px,5vw,64px);padding-right:clamp(20px,5vw,64px)}
 </style>
 </head>
 <body>
 <div style="font-family: 'Futuru', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 500; color: #1A1A2E; background: #FFFFFF; line-height: 1.6; -webkit-font-smoothing: antialiased;">
 
-<header class="topo" style="position: relative; background: #8338EB; color: #FFFFFF; padding: 14px clamp(20px, 5vw, 64px); display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;">
-  <a href="#topo" aria-label="Seja Creator, início" style="display: flex; align-items: center; text-decoration: none;"><img loading="lazy" src="/assets/Simbolo_SEJA_BRANCO.webp" width="800" height="838" alt="" style="width: 36px; height: auto; display: block;"></a>
-  <nav class="nav-links" aria-label="Seções" style="display: flex; gap: 32px; font-size: 17px; font-weight: 600;">
-    <a href="#o-que-fazemos" style="text-decoration: none;">O que fazemos</a>
-    <a href="#historias" style="text-decoration: none;">Histórias</a>
-    <a href="#editais" style="text-decoration: none;">Editais</a>
-    <a href="#formacao" style="text-decoration: none;">Formação</a>
-    <a href="#feito-por" style="text-decoration: none;">Quem somos</a>
-    <a href="/blog/" style="text-decoration: none;">Blog</a>
-  </nav>
-  <details class="menu-mobile">
-    <summary aria-label="Abrir menu"><span class="hamburguer" aria-hidden="true"><span></span><span></span><span></span></span><span class="sr">Menu</span></summary>
-    <nav aria-label="Menu">
-      <a href="#o-que-fazemos">O que fazemos</a>
-      <a href="#historias">Histórias</a>
-      <a href="#editais">Editais</a>
-      <a href="#formacao">Formação</a>
-      <a href="#feito-por">Quem somos</a>
-      <a href="/blog/">Blog</a>
-    </nav>
-  </details>
-  <a class="cta-topo" href="https://wa.me/5551991006411?text=Oi%2C%20Filipe%21%20Vi%20o%20site%20da%20Seja%20e%20quero%20conversar%20sobre%20a%20divulga%C3%A7%C3%A3o%20da%20minha%20pesquisa." target="_blank" rel="noopener" style="background: #FFFFFF; color: #8338EB; padding: 10px 22px; border-radius: 999px; font-weight: 800; font-size: 15px; text-transform: uppercase; text-decoration: none;">Falar com especialista</a>
-</header>
+<Topo mensagem="Oi, Filipe! Vi o site da Seja e quero conversar sobre a divulgação da minha pesquisa." />
 <main>
 
 <section id="topo" class="hero secao" style="position: relative; overflow: hidden; color: #FFFFFF; text-align: center; padding: 96px clamp(20px, 5vw, 64px) 0;">
