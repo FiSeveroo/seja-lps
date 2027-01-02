@@ -63,7 +63,7 @@ Botões de WhatsApp: `https://wa.me/5551991006411?text=` + mensagem pré-escrita
 
 ## 6. Checagem visual (antes de entregar)
 
-Playwright e Chromium costumam estar pré-instalados no ambiente (não rodar `playwright install`). Gerar o site com `npm run build`, servir `dist/` (ex.: `npx serve dist`) e tirar screenshots de página inteira em 1440, 768 e 390px, passando a URL da página (ex.: http://localhost:3000/ciencia/). Para testar também os redirecionamentos, use `npx wrangler dev` no lugar do serve:
+Playwright e Chromium costumam estar pré-instalados no ambiente (não rodar `playwright install`). Gerar o site com `npm run build`, servir `dist/` (ex.: `npx serve dist`) e tirar screenshots de página inteira em 1440, 768 e 390px, passando a URL da página (ex.: http://localhost:3000/servicos/). Para testar também os redirecionamentos, use `npx wrangler dev` no lugar do serve:
 
 ```js
 const { chromium } = require('playwright');

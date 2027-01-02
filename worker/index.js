@@ -14,8 +14,8 @@ const SUBDOMINIOS = {
 // Página antiga → página nova (sem barra no fim, em minúsculas)
 const PAGINAS = {
   '/home': '/',
-  '/blank': '/ciencia/',
-  '/sejapesquisa': '/ciencia/',
+  '/blank': '/servicos/',
+  '/sejapesquisa': '/servicos/',
 };
 
 export default {
@@ -26,6 +26,13 @@ export default {
     if (pasta) {
       const caminho = (pasta + url.pathname.slice(1)).replace(/\/{2,}/g, '/');
       return Response.redirect(`https://${DOMINIO}${caminho}${url.search}`, 301);
+    }
+
+    // Endereço antigo dos serviços: /ciencia/... leva a /servicos/...
+    if (/^\/ciencia(\/|$)/i.test(url.pathname)) {
+      url.pathname = url.pathname.replace(/^\/ciencia/i, '/servicos');
+      if (!url.pathname.endsWith('/')) url.pathname += '/';
+      return Response.redirect(url.toString(), 301);
     }
 
     const pagina = PAGINAS[url.pathname.replace(/\/+$/, '').toLowerCase()];

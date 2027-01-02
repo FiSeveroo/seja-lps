@@ -88,7 +88,7 @@ No mesmo levantamento, cada pôster levou de dois a três dias de trabalho, e ce
 
 <small>Fonte: Jambor (2023).</small>
 
-A própria autora recomenda que quem orienta ofereça um pôster de exemplo como ponto de partida (Jambor, 2023). Para um grupo de pesquisa, isso pode ser um modelo de banner com a cara do grupo: logo, cores, fontes e espaços já definidos, para que cada pessoa gaste o tempo na mensagem em vez do layout. É uma das peças que entram numa [identidade visual para grupos de pesquisa](/ciencia/identidade-visual-para-grupos-de-pesquisa/).
+A própria autora recomenda que quem orienta ofereça um pôster de exemplo como ponto de partida (Jambor, 2023). Para um grupo de pesquisa, isso pode ser um modelo de banner com a cara do grupo: logo, cores, fontes e espaços já definidos, para que cada pessoa gaste o tempo na mensagem em vez do layout. É uma das peças que entram numa [identidade visual para grupos de pesquisa](/servicos/identidade-visual-para-grupos-de-pesquisa/).
 
 ## Tamanho e ferramentas
 
@@ -126,7 +126,7 @@ As recomendações acima servem, portanto, como ponto de partida, sem virar fór
 
 ## O banner como porta de entrada
 
-Um banner científico bem feito ajuda a pesquisa a ser vista no meio de muitas outras, abre conversas com colegas e pode ser o começo de parcerias. Vale tratá-lo como comunicação, com o mesmo cuidado que se dá ao artigo, e pensar no que acontece depois do congresso. Se o seu grupo quer sair do improviso a cada evento, a Seja pode ajudar a criar a [identidade visual do grupo](/ciencia/identidade-visual-para-grupos-de-pesquisa/), com modelos de banner e de slides prontos para usar.
+Um banner científico bem feito ajuda a pesquisa a ser vista no meio de muitas outras, abre conversas com colegas e pode ser o começo de parcerias. Vale tratá-lo como comunicação, com o mesmo cuidado que se dá ao artigo, e pensar no que acontece depois do congresso. Se o seu grupo quer sair do improviso a cada evento, a Seja pode ajudar a criar a [identidade visual do grupo](/servicos/identidade-visual-para-grupos-de-pesquisa/), com modelos de banner e de slides prontos para usar.
 
 ## Referências
 

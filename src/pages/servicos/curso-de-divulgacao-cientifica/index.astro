@@ -5,7 +5,7 @@
 // notas/dados-com-fonte.md. As perguntas do FAQPage são as mesmas da seção de perguntas.
 import Base from '../../../layouts/Base.astro';
 
-const url = 'https://sejacreator.com.br/ciencia/curso-de-divulgacao-cientifica/';
+const url = 'https://sejacreator.com.br/servicos/curso-de-divulgacao-cientifica/';
 const mensagem = 'Oi, Filipe! Vi a página do curso de divulgação científica da Seja e quero conversar sobre uma formação para o meu grupo.';
 const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
 
@@ -74,7 +74,7 @@ const dados = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
-      { '@type': 'ListItem', position: 2, name: 'Serviços', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 2, name: 'Serviços', item: 'https://sejacreator.com.br/servicos/' },
       { '@type': 'ListItem', position: 3, name: 'Curso de divulgação científica', item: url },
     ],
   },
@@ -91,7 +91,7 @@ const temas = [
 <Base
   titulo="Curso de divulgação científica para grupos de pesquisa"
   descricao="Formação em divulgação científica para grupos de pesquisa e pós-graduação: como as plataformas funcionam e como transformar a pesquisa em conteúdo."
-  caminho="/ciencia/curso-de-divulgacao-cientifica/"
+  caminho="/servicos/curso-de-divulgacao-cientifica/"
   dados={dados}
   mensagem={mensagem}
 >
@@ -217,7 +217,7 @@ const temas = [
       <div class="historia">
         <img src="/assets/nos-em-redes.webp" width="360" height="250" loading="lazy" alt="Participantes do 1º Seminário Nós em redes">
         <h3>Formação com o Grupo Lola</h3>
-        <p>A formação da equipe abriu o Nós em redes, projeto do Grupo Lola (Unisinos) aprovado no edital FAPERGS 06/2025, que a Seja executa em seis etapas até 2028. Veja como funciona o <a href="/ciencia/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a>.</p>
+        <p>A formação da equipe abriu o Nós em redes, projeto do Grupo Lola (Unisinos) aprovado no edital FAPERGS 06/2025, que a Seja executa em seis etapas até 2028. Veja como funciona o <a href="/servicos/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a>.</p>
       </div>
     </div>
   </div>
@@ -232,7 +232,7 @@ const temas = [
         <p>{p.a}</p>
       </details>
     ))}
-    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também <a href="/servicos/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
   </div>
 </section>
 
