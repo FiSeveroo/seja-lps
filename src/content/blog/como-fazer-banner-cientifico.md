@@ -5,6 +5,8 @@ linhaFina: "O que a pesquisa sobre pôsteres acadêmicos diz sobre mensagem, tex
 descricao: "Veja como fazer um banner científico: normas do evento, mensagem principal, pouco texto, figuras, QR code, revisão e apresentação, com base em pesquisas."
 data: 2027-01-05
 autor: filipe-severo
+capa: ./imagens/banner-capa.webp
+capaAlt: "Ilustração de três banners científicos em cavaletes numa sala de congresso; duas pessoas param diante do banner do meio, que tem um título em destaque, um gráfico de barras colorido e um QR code, e uma delas aponta para o gráfico"
 rascunho: true
 temas: ["banner científico", "pôster científico", "banner acadêmico", "congresso", "comunicação científica"]
 ---
@@ -106,6 +108,8 @@ O mesmo estudo traz um alerta sobre o depois: 73% dos participantes conversaram 
 Por isso, vale facilitar esse caminho: o QR code para o artigo ou para o perfil do grupo, um contato visível no banner e, se fizer sentido, um cartão ou uma versão digital para quem quiser levar.
 
 ## Erros comuns
+
+![Dois banners científicos lado a lado: à esquerda, um banner lotado de texto, tabelas e caixas; à direita, o mesmo conteúdo com título em destaque, um gráfico grande, três tópicos curtos e um QR code](./imagens/banner-antes-depois.webp)
 
 - Colar o resumo inteiro e deixar a conclusão no fim.
 - Começar a montar o banner sem ler as normas do evento.
