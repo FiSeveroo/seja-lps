@@ -197,6 +197,11 @@ def servico_formacao():
     return 120, 120, quadro(8, 24, 104, 66, LILAS, AMARELO), BRANCO
 
 
+
+def servico_identidade():
+    """Identidade visual: "logo, cores e modelos do grupo" → o painel com logo, tipografia e paleta."""
+    return 120, 120, painel_identidade(6, 20, 108, 80, LILAS), BRANCO
+
 # ---------------------------------------------------------------- ícones da linha do tempo da CAPES (/ciencia/, fundo cinza claro)
 def capes_qualis():
     """Até 2024, "lista de revistas com nota Qualis" → pilha de revistas com uma estrela."""
@@ -267,6 +272,12 @@ def home_servico_formacao():
                   notebook_costas(150, 290, 100, 64))
 
 
+def home_servico_identidade():
+    """Identidade visual, "a mesma cara em tudo": a pessoa da Seja apresenta o painel da identidade."""
+    return _dupla(painel_identidade(190, 30, 180, 130, LILAS), "seja",
+                  notebook_costas(150, 290, 100, 64))
+
+
 def identidade_topo():
     """/ciencia/identidade-visual-para-grupos-de-pesquisa/, primeiro bloco: a identidade
     do grupo montada no painel (logo, tipografia, paleta) e já aplicada num post e num
@@ -315,10 +326,12 @@ CENAS = {
     "ilustra-servico-parceria-v1": servico_parceria,
     "ilustra-servico-editais-v1": servico_editais,
     "ilustra-servico-formacao-v1": servico_formacao,
+    "ilustra-servico-identidade-v1": servico_identidade,
     "ilustra-home-servico-projeto-v1": home_servico_projeto,
     "ilustra-home-servico-parceria-v1": home_servico_parceria,
     "ilustra-home-servico-editais-v1": home_servico_editais,
     "ilustra-home-servico-formacao-v1": home_servico_formacao,
+    "ilustra-home-servico-identidade-v1": home_servico_identidade,
     "ilustra-ciencia-capes-qualis-v1": capes_qualis,
     "ilustra-ciencia-capes-artigo-v1": capes_artigo,
     "ilustra-ciencia-capes-coleta-v1": capes_coleta,
