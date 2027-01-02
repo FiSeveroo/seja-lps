@@ -125,7 +125,7 @@ Dados do post "Banner científico: como fazer um pôster que as pessoas param pa
 | Nenhum modelo de pôster aceito como padrão; incluir algumas referências; QR code para métodos e referências, sem precisar abrir o link para entender a mensagem; regra de "10 por 10" (síntese dos autores). | Peeters et al. (2025), Discussão e Recomendações. |
 | 103 pôsteres num congresso de câncer na Dinamarca (2024): primeira impressão média de 32,5 (#BetterPoster) contra 25,7 (clássico), escala de 0 a 50; os dois formatos chegam a notas altas quando bem pensados; mensagem no topo. | Bentsen e Østergaard (2025), Journal of Cancer Education, DOI 10.1007/s13187-025-02622-1. |
 | 34 autores de pôsteres no Reino Unido (2007-2008): 94% veem imagem e composição como o que chama a atenção; 73% lembram mais da imagem que do conteúdo; 73% conversaram com o autor e 30% continuaram a conversa depois. | Rowe e Ilic (2009), BMC Medical Education 9, 71, Resultados e Tabelas 1 e 2. |
-| 90 pesquisadores das ciências da vida: dois a três dias por pôster, cerca de metade em design; 67% sem nenhum retorno; 51% usam programas de vetor e 31% PowerPoint. Entre 23 entrevistados, 17 partiram de pôster antigo e nenhum teve formação em design ou preparo de pôster. | Jambor (2023), Frontiers in Bioinformatics 3, 1216139, Resultados. |
+| 90 pesquisadores de biologia e medicina: dois a três dias por pôster, cerca de metade em design; 67% sem nenhum retorno; 51% usam programas de vetor e 31% PowerPoint. Entre 23 entrevistados, 17 partiram de pôster antigo e nenhum teve formação em design ou preparo de pôster. | Jambor (2023), Frontiers in Bioinformatics 3, 1216139, Resultados. |
 
 ## Referências (ABNT)
 
