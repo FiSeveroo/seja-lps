@@ -1,5 +1,5 @@
 ---
-// Cabeçalho único do site (home, /ciencia/, páginas de serviço, blog, autor).
+// Cabeçalho único do site (home, /servicos/, páginas de serviço, blog, autor).
 // O item da página atual aparece marcado e sem link; nas subpáginas, o item da seção fica marcado.
 // A mensagem do WhatsApp muda com a página.
 const {
@@ -9,7 +9,7 @@ const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensag
 const caminho = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : Astro.url.pathname + '/';
 const itens = [
   { href: '/', texto: 'Início', secao: (c) => c === '/' },
-  { href: '/ciencia/', texto: 'Serviços', secao: (c) => c.startsWith('/ciencia/') },
+  { href: '/servicos/', texto: 'Serviços', secao: (c) => c.startsWith('/servicos/') },
   { href: '/#historias', texto: 'Histórias', secao: () => false },
   { href: '/blog/', texto: 'Blog', secao: (c) => c.startsWith('/blog/') || c.startsWith('/autor/') },
   { href: '/#feito-por', texto: 'Quem somos', secao: () => false },

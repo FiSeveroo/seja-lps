@@ -16,7 +16,7 @@ Primeiro parágrafo: a ideia principal do texto, já nas primeiras linhas.
 
 ## Intertítulo
 
-Texto com **negrito**, [link](https://sejacreator.com.br/ciencia/) e listas:
+Texto com **negrito**, [link](https://sejacreator.com.br/servicos/) e listas:
 
 - item
 - item

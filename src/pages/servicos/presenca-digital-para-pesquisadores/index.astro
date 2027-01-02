@@ -6,7 +6,7 @@
 // As perguntas do FAQPage são as mesmas da seção de perguntas.
 import Base from '../../../layouts/Base.astro';
 
-const url = 'https://sejacreator.com.br/ciencia/presenca-digital-para-pesquisadores/';
+const url = 'https://sejacreator.com.br/servicos/presenca-digital-para-pesquisadores/';
 const mensagem = 'Oi, Filipe! Vi a página de presença digital para pesquisadores da Seja e quero conversar sobre a minha presença digital.';
 const whatsapp = 'https://wa.me/5551991006411?text=' + encodeURIComponent(mensagem);
 
@@ -79,7 +79,7 @@ const dados = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Início', item: 'https://sejacreator.com.br/' },
-      { '@type': 'ListItem', position: 2, name: 'Serviços', item: 'https://sejacreator.com.br/ciencia/' },
+      { '@type': 'ListItem', position: 2, name: 'Serviços', item: 'https://sejacreator.com.br/servicos/' },
       { '@type': 'ListItem', position: 3, name: 'Presença digital para pesquisadores', item: url },
     ],
   },
@@ -88,7 +88,7 @@ const dados = [
 <Base
   titulo="Presença digital para pesquisadores · Seja Creator"
   descricao="Acompanhamento contínuo para a sua pesquisa estar nas redes sociais e plataformas digitais com constância: estratégia, edição, design e comunidade."
-  caminho="/ciencia/presenca-digital-para-pesquisadores/"
+  caminho="/servicos/presenca-digital-para-pesquisadores/"
   dados={dados}
   mensagem={mensagem}
 >
@@ -229,7 +229,7 @@ const dados = [
         <p>{p.a}</p>
       </details>
     ))}
-    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também o <a href="/ciencia/curso-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">curso de divulgação científica</a>, o <a href="/ciencia/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a> e <a href="/ciencia/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
+    <p style="margin: 32px 0 0; font-size: 19px; line-height: 1.65;">Veja também o <a href="/servicos/curso-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">curso de divulgação científica</a>, o <a href="/servicos/plano-de-divulgacao-cientifica/" style="font-weight: 700; color: #8338EB;">plano de divulgação científica para editais</a> e <a href="/servicos/" style="font-weight: 700; color: #8338EB;">todos os serviços da Seja para pesquisadores</a>.</p>
   </div>
 </section>
 
