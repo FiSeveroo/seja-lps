@@ -76,7 +76,7 @@ Pôster também é ciência, e a revisão recomenda incluir algumas referências
 
 ### 8. Peça retorno antes de imprimir
 
-Num levantamento com 90 pesquisadores das ciências da vida, 67% não receberam nenhum retorno sobre o pôster antes de apresentar.
+Num levantamento com 90 pesquisadores de biologia e medicina, 67% não receberam nenhum retorno sobre o pôster antes de apresentar.
 
 <small>Fonte: Jambor (2023), Frontiers in Bioinformatics, v. 3, 1216139.</small>
 
@@ -120,7 +120,7 @@ Por isso, vale facilitar esse caminho: o QR code para o artigo ou para o perfil 
 
 ## O que os estudos ainda não dizem
 
-Boa parte das orientações sobre pôsteres é opinião de pesquisadores experientes, baseada na própria experiência, e os próprios autores da revisão chamam a atenção para isso (Peeters et al., 2025). O estudo dinamarquês mediu a avaliação de especialistas; o que o público aprendeu ou lembrou ficou de fora, e as autoras reconhecem que preferiam o formato #BetterPoster. A pesquisa de Rowe e Ilic (2009) ouviu só 34 autores, e o levantamento de Jambor (2023) se restringe às ciências da vida. Nenhum dos estudos que usamos aqui foi feito no Brasil.
+Boa parte das orientações sobre pôsteres é opinião de pesquisadores experientes, baseada na própria experiência, e os próprios autores da revisão chamam a atenção para isso (Peeters et al., 2025). O estudo dinamarquês mediu a avaliação de especialistas; o que o público aprendeu ou lembrou ficou de fora, e as autoras reconhecem que preferiam o formato #BetterPoster. A pesquisa de Rowe e Ilic (2009) ouviu só 34 autores, e o levantamento de Jambor (2023) ouviu só pessoas da biologia e da medicina. Nenhum dos estudos que usamos aqui foi feito no Brasil.
 
 As recomendações acima servem, portanto, como ponto de partida, sem virar fórmula. A regra que aparece em todos os estudos é a mesma: uma mensagem clara, organizada para quem passa, sem abrir mão do rigor.
 
