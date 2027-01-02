@@ -55,7 +55,7 @@ No Brasil, o bate-papo e a entrevista são os formatos mais comuns. No levantame
 | Solo | uma pessoa fala sozinha sobre um tema | domínio do assunto e boa leitura em voz alta |
 | Pílulas | episódios curtos, de poucos minutos | constância e capacidade de síntese |
 
-<small>Fonte: descrição dos formatos em Figueira e Bevilaqua (2022, p. 128 e 133). A coluna "o que exige do grupo" é leitura da Seja.</small>
+<small>Fonte: elaborado pela Seja Creator com base em Figueira e Bevilaqua (2022, p. 128, 133).<br>Nota: a coluna "o que exige do grupo" é leitura da Seja Creator.</small>
 
 A escolha do formato depende menos do gosto e mais do que o grupo consegue manter. Storytelling, por exemplo, pede um roteiro bem trabalhado para cada episódio (Figueira; Bevilaqua, 2022, p. 133). Entrevistas e bate-papos pedem menos texto, mas dependem de agenda e de convidados. O [texto sobre como escolher o formato](/blog/como-escolher-formato-divulgar-pesquisa/) ajuda a decidir se o podcast é o caminho certo para a sua pesquisa.
 

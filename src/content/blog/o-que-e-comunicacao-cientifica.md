@@ -32,7 +32,7 @@ Bueno (2010, p. 2-5) organiza a diferença entre os dois conceitos em quatro asp
 | Canais | periódicos, congressos, teses, eventos acadêmicos | imprensa, livros, palestras, exposições, rádio, internet |
 | Intenção | fazer a informação circular entre os pares | ampliar o acesso ao conhecimento e incluir mais gente no debate |
 
-<small>Fonte: Bueno (2010, p. 2-5), em síntese da Seja.</small>
+<small>Fonte: elaborado pela Seja Creator com base em Bueno (2010, p. 2-5).</small>
 
 A segunda linha é a que mais pesa no dia a dia de quem pesquisa. Para Bueno (2010, p. 3), a divulgação exige a "decodificação ou recodificação do discurso especializado", e isso cria uma tensão permanente: recursos como metáforas e infográficos ajudam a comunicar, mas podem comprometer a precisão. Não existe fórmula que resolva essa tensão de uma vez. Ela se resolve caso a caso, com atenção a quem vai ler.
 
