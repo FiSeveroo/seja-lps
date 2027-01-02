@@ -23,6 +23,11 @@ Texto com **negrito**, [link](https://sejacreator.com.br/ciencia/) e listas:
 
 > Uma frase em destaque.
 
-Todo dado leva fonte logo abaixo, na redação de notas/dados-com-fonte.md:
+Todo dado leva fonte logo abaixo, no padrão ABNT (NBR 10520:2023 e NBR 14724), só com a chamada autor-data
+(a referência completa vai na lista de Referências do fim do post). Registrar o dado em notas/dados-com-fonte.md.
 
-<small>Fonte: nome da fonte, ano.</small>
+<small>Fonte: Sobrenome (2025, p. 12).</small>
+
+Exemplos: "Fonte: Peeters et al. (2025, tabela 1).", "Fonte: Rowe e Ilic (2009).",
+"Fonte: CAPES (2025, p. 45)." Quadro ou tabela montados pela Seja a partir de uma fonte:
+"Fonte: elaborado pela Seja Creator com base em Bueno (2010, p. 2-5)." Observação nossa vai depois, como "Nota: ...".

@@ -30,19 +30,19 @@ Uma revisão sistemática publicada em 2025 reuniu 396 artigos sobre pôsteres a
 - 80% recomendam usar pouco texto;
 - 70% pedem que a mensagem principal apareça em destaque.
 
-<small>Fonte: Peeters et al. (2025), Innovations in Pharmacy, v. 16, n. 3, Tabela 1.</small>
+<small>Fonte: Peeters et al. (2025, tabela 1).</small>
 
 Os autores resumem o que a literatura pede numa expressão: comunicação visual baseada em ciência (Peeters et al., 2025). O pôster precisa ser visual e, ao mesmo tempo, manter o rigor de um trabalho científico.
 
 Um estudo feito num congresso de pesquisa em câncer na Dinamarca testou isso na prática. Avaliadores independentes deram notas a 103 pôsteres. Os que seguiam o formato #BetterPoster, com a mensagem principal em destaque e pouco texto, tiveram primeira impressão média de 32,5 pontos, contra 25,7 dos pôsteres no formato clássico, numa escala de 0 a 50.
 
-<small>Fonte: Bentsen e Østergaard (2025), Journal of Cancer Education.</small>
+<small>Fonte: Bentsen e Østergaard (2025).</small>
 
 A conclusão das autoras, porém, é equilibrada: os dois formatos chegaram a notas altas quando foram bem pensados, e o que importa é equilibrar texto, imagens e estrutura (Bentsen; Østergaard, 2025).
 
 A imagem também pesa para quem apresenta. Numa pesquisa com autores de pôsteres em duas conferências no Reino Unido, 94% concordaram que imagem e composição são o que chama a atenção de quem passa, e 73% lembravam mais da imagem de um pôster do que do seu conteúdo.
 
-<small>Fonte: Rowe e Ilic (2009), BMC Medical Education, v. 9, 71.</small>
+<small>Fonte: Rowe e Ilic (2009).</small>
 
 ## Como fazer um banner científico, passo a passo
 
@@ -78,7 +78,7 @@ Pôster também é ciência, e a revisão recomenda incluir algumas referências
 
 Num levantamento com 90 pesquisadores de biologia e medicina, 67% não receberam nenhum retorno sobre o pôster antes de apresentar.
 
-<small>Fonte: Jambor (2023), Frontiers in Bioinformatics, v. 3, 1216139.</small>
+<small>Fonte: Jambor (2023).</small>
 
 Mostrar o banner a colegas, inclusive de fora da sua área, ajuda a ver o que não está claro (Peeters et al., 2025). Uma reunião de grupo de 20 minutos, com os pôsteres do congresso projetados na parede, já resolve muita coisa.
 
@@ -86,7 +86,7 @@ Mostrar o banner a colegas, inclusive de fora da sua área, ajuda a ver o que n�
 
 No mesmo levantamento, cada pôster levou de dois a três dias de trabalho, e cerca de metade desse tempo foi gasta só com design. Entre 23 apresentadores entrevistados num congresso, 17 partiram de um pôster antigo, delas ou de colegas, e nenhum tinha recebido formação em design ou em preparo de pôster.
 
-<small>Fonte: Jambor (2023), Frontiers in Bioinformatics, v. 3, 1216139.</small>
+<small>Fonte: Jambor (2023).</small>
 
 A própria autora recomenda que quem orienta ofereça um pôster de exemplo como ponto de partida (Jambor, 2023). Para um grupo de pesquisa, isso pode ser um modelo de banner com a cara do grupo: logo, cores, fontes e espaços já definidos, para que cada pessoa gaste o tempo na mensagem em vez do layout. É uma das peças que entram numa [identidade visual para grupos de pesquisa](/ciencia/identidade-visual-para-grupos-de-pesquisa/).
 
@@ -102,7 +102,7 @@ O banner abre a conversa, e quem pesquisa conduz. Na pesquisa de Rowe e Ilic (20
 
 O mesmo estudo traz um alerta sobre o depois: 73% dos participantes conversaram com o autor de um pôster, mas só 30% continuaram a conversa depois do evento.
 
-<small>Fonte: Rowe e Ilic (2009), BMC Medical Education, v. 9, 71.</small>
+<small>Fonte: Rowe e Ilic (2009).</small>
 
 Por isso, vale facilitar esse caminho: o QR code para o artigo ou para o perfil do grupo, um contato visível no banner e, se fizer sentido, um cartão ou uma versão digital para quem quiser levar.
 
